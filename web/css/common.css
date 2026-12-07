@@ -45,6 +45,62 @@
 
     --border-line-break: #dfd4c9;
     --icon-box: #efeae5;
+
+    /*font-size*/
+
+    /*Banner-Title*/
+    --h1-size: 160px;
+
+    /*Display Title*/
+    --h2-size: 70px;
+
+    /*Section Title */
+    --h3-size: 57px;
+
+    /*Title */
+    --h4-size: 35px;
+
+    /*Sub-Headings */
+    --h5-size: 23px;
+
+    /*Review Names */
+    --h6-size: 18px;
+
+    /*Paragraph */
+    --p-size: 16px;
+
+
+
+    /*Others*/
+
+    --nav-size: 16px;
+    --nav-line-height: 24px;
+
+    --eyebrow-size: 14px;
+
+    --banner-subtitle-size: 57px;
+
+    --banner-desc-size: 35px;
+
+    --footer-bg-size: 250px;
+
+    --stats-size: 95px;
+    /*For By the Numbers Section numbers*/
+
+    --description-size: 14px;
+    --description-line-height: 17px;
+
+    --button-size: 16px;
+    --button-line-height: 19px;
+
+    --footer-links-size: 16px;
+
+    --dropdown-title-size: 35px;
+
+    --menu-item-size: 23px;
+    /*for the price oso*/
+
+    --promo-title-size: 47px;
 }
 
 /*btn-setting*/
