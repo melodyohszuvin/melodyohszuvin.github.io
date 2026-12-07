@@ -50,83 +50,128 @@
     --nav-light: #ffffff;
     --nav-dark: var(--text-base);
     --nav-hover: #f6b218;
-
-    /*font-size*/
-
-    /*Banner-Title*/
-    --h1-size: 160px;
-
-    /*Display Title*/
-    --h2-size: 70px;
-
-    /*Section Title */
-    --h3-size: 57px;
-
-    /*Title */
-    --h4-size: 35px;
-
-    /*Sub-Headings */
-    --h5-size: 23px;
-
-    /*Review Names */
-    --h6-size: 18px;
-
-    /*Paragraph */
-    --p-size: 16px;
+}
 
 
-    /*Others*/
+/*font-size*/
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+}
 
-    --nav-size: 16px;
-    --nav-line-height: 24px;
-    --nav-font-family: var(--font-heading);
+/*Banner-Title*/
+h1 {
+    font-size: 160px;
+}
 
-    --eyebrow-size: 14px;
-    --eyebrow-font-family: var(--font-heading);
+/*Display Title*/
+h2 {
+    font-size: 70px;
+}
 
-    --banner-subtitle-size: 57px;
-    --banner-subtitle-font-family: var(--font-heading);
+/*Section Title */
+h3 {
+    font-size: 57px;
+}
 
-    --banner-desc-size: 35px;
-    --banner-desc-font-family: var(--font-heading);
+/*Title */
+h4 {
+    font-size: 35px;
+}
 
-    --footer-bg-size: 250px;
-    --footer-bg-font-family: var(--font-heading);
+/*Sub-Headings */
+h5 {
+    font-size: 23px;
+}
 
-    --stats-size: 95px;
-    --stats-font-family: var(--font-heading);
-    /*For By the Numbers Section numbers*/
+/*Review Names */
+h6 {
+    font-size: 18px;
+}
 
-    --description-size: 14px;
-    --description-line-height: 17px;
-    --description-font-family: var(--font-body);
+/*Paragraph */
+p {
+    font-size: 16px;
+    font-family: var(--font-body);
+}
 
-    --button-size: 16px;
-    --button-line-height: 19px;
-    --button-font-family: var(--font-heading);
 
-    --footer-links-size: 16px;
-    --footer-links-font-family: var(--font-body);
+/*Others*/
 
-    --dropdown-title-size: 35px;
-    --dropdown-title-font-family: var(--font-heading);
+.nav-link {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    line-height: 24px;
+}
 
-    --menu-item-size: 23px;
-    --menu-item-font-family: var(--font-heading);
-    /*for the price oso*/
+.eyebrow {
+    font-family: var(--font-heading);
+    font-size: 14px;
+}
 
-    --promo-title-size: 47px;
-    --promo-title-font-family: var(--font-heading);
+.banner-subtitle {
+    font-family: var(--font-heading);
+    font-size: 57px;
+    line-height: 63px;
+}
+
+.banner-desc {
+    font-family: var(--font-heading);
+    font-size: 35px;
+    line-height: 39px;
+}
+
+.footer-bg-text {
+    font-family: var(--font-heading);
+    font-size: 250px;
+}
+
+.stats {
+    font-family: var(--font-heading);
+    font-size: 95px;
+}
+
+.description {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.btn {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    line-height: 19px;
+}
+
+.footer-link {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.dropdown-title {
+    font-family: var(--font-heading);
+    font-size: 35px;
+}
+
+.menu-item-title {
+    font-family: var(--font-heading);
+    font-size: 23px;
+}
+
+.promo-title {
+    font-family: var(--font-heading);
+    font-size: 47px;
+    line-height: 52px;
 }
 
 .menu-nav {
     background: transparent;
     color: var(--nav-color);
-
-    .menu-nav .nav-link:hover,
-    .menu-nav .nav-link.active {
-        color: var(--nav-hover);
-    }
 }
 
 .menu-nav-light {
@@ -134,15 +179,58 @@
 }
 
 .menu-nav-dark {
-    --nav-color: var(--nav-darks);
+    --nav-color: var(--nav-dark);
 }
 
 .menu-nav-inner {
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 32px;
+    align-items: center;
     padding: 20px 80px;
+}
+
+.menu-nav .logo img {
+    display: block;
+    width: 224px;
+    height: auto;
+
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.menu-nav .nav-link {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    line-height: 24px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--nav-color);
+}
+
+.menu-nav .nav-link.active,
+.menu-nav .nav-link:hover {
+    color: var(--nav-hover);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.menu-nav .nav-phone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-nav .nav-phone img {
+    width: 24px;
+    height: auto;
 }
 
 /*btn-setting*/
@@ -156,7 +244,7 @@
 }
 
 .btn-nav {
-    font-size: 15px;
+    font-size: 20px;
     padding: 15px 24px;
 }
 
@@ -191,72 +279,142 @@
 }
 
 @media (max-width: 1024px) {
-    :root {
-        --h1-size: 136px;
+    h1 {
+        font-size: 136px;
+    }
 
-        --h2-size: 36px;
+    h2 {
+        font-size: 36px;
+    }
 
-        --h3-size: 44px;
+    h3 {
+        font-size: 44px;
+    }
 
-        --h4-size: 22px;
+    h4 {
+        font-size: 22px;
+    }
 
-        --h5-size: 20px;
+    h5 {
+        font-size: 20px;
+    }
 
-        --h6-size: 18px;
+    h6 {
+        font-size: 18px;
+    }
 
-        --p-size: 16px;
+    p {
+        font-size: 16px;
+    }
 
-        --nav-size: 23px;
-        --nav-line-height: 27px;
+    .nav-link {
+        font-size: 23px;
+        line-height: 27px;
+    }
 
-        --stat-size: 60px;
+    .banner-subtitle {
+        font-size: 38px;
+        line-height: 48px;
+    }
 
-        --footer-bg-size: 226px;
+    .banner-desc {
+        font-size: 31px;
+        line-height: 35px;
+    }
 
-        --banner-desc-size: 31px;
-        --banner-subtitle-size: 38px;
+    .footer-bg-text {
+        font-size: 226px;
+    }
 
-        --nav-size: 23px;
-        --nav-line-height: 27px;
-        --button-line-height: 16px;
-        --dropdown-title-size: 28px;
-        --menu-item-size: 20px;
-        --promo-title-size: 36px;
+    .stats {
+        font-size: 60px;
+    }
+
+    .btn {
+        line-height: 16px;
+    }
+
+    .dropdown-title {
+        font-size: 28px;
+    }
+
+    .menu-item-title {
+        font-size: 20px;
+    }
+
+    .promo-title {
+        font-size: 36px;
+        line-height: 40px;
     }
 }
 
 @media (max-width: 767px) {
-    :root {
-        --h1-size: 100px;
+    h1 {
+        font-size: 100px;
+    }
 
-        --h2-size: 31px;
+    h2 {
+        font-size: 31px;
+    }
 
-        --h3-size: 36px;
+    h3 {
+        font-size: 36px;
+    }
 
-        --h4-size: 22px;
+    h4 {
+        font-size: 22px;
+    }
 
-        --h5-size: 19px;
+    h5 {
+        font-size: 19px;
+    }
 
-        --h6-size: 17px;
+    h6 {
+        font-size: 17px;
+    }
 
-        --p-size: 15px;
+    p {
+        font-size: 15px;
+    }
 
+    .banner-subtitle {
+        font-size: 22px;
+        line-height: 25px;
+    }
 
-        --button-size: 15px;
-        --button-line-height: 19px;
+    .banner-desc {
+        font-size: 26px;
+        line-height: 35px;
+    }
 
-        --footer-links-size: 15px;
-        --footer-links-line-height: 24px;
+    .footer-bg-text {
+        font-size: 132px;
+    }
 
-        --dropdown-title-size: 26px;
+    .stats {
+        font-size: 50px;
+    }
 
-        --stat-size: 50px;
-        --footer-bg-size: 132px;
+    .btn {
+        font-size: 15px;
+        line-height: 19px;
+    }
 
-        --banner-desc-size: 26px;
-        --banner-subtitle-size: 22px;
+    .footer-link {
+        font-size: 15px;
+        line-height: 24px;
+    }
 
-        --menu-item-size: 20px;
-        --promo-title-size: 31px;
+    .dropdown-title {
+        font-size: 26px;
+    }
+
+    .menu-item-title {
+        font-size: 20px;
+    }
+
+    .promo-title {
+        font-size: 31px;
+        line-height: 35px;
     }
 }
