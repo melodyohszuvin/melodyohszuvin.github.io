@@ -4,16 +4,19 @@
 :root {
     --text-base: #2A201D;
 
+    /*bg-color*/
     --bg-default: #EFEAE5;
     --bg-location-menu: #EEE2D6;
     --bg-banner-primary: #ca2f06;
     --bg-promotion: #f6b218;
     --bg-footer: #250c05;
 
+    /*banner-color*/
     --banner-title: #ffffff;
     --banner-title-promotion: #ca2f06;
     --text-highlight: #ca2f06;
 
+    /*text*/
     /*heading-text*/
     --text-primary: var(--text-base);
     --text-heading: var(--text-base);
@@ -33,4 +36,40 @@
     /*font-family*/
     --font-heading: "Lilita One", sans-serif;
     --font-body: "Rubik", sans-serif;
+
+    /*btn*/
+    --defalt-btn: #f6b218;
+    --defalt-hover: #EBA70C;
+    --readmore-btn: #ca2f06;
+    --readmore-hover: #B22A06;
+
+    /*btn-setting*/
+    .btn {
+        font-family: var(--font-heading);
+        text-decoration: none;
+        color: var(--bg-default);
+        background: var(--defalt-btn);
+        font-size: 16px;
+        padding: 18px 40px;
+    }
+
+    .btn-nav {
+        font-size: 15px;
+        padding: 15px 24px;
+    }
+
+    .btn:hover,
+    .btn-nav {
+        background: var(--defalt-hover);
+    }
+
+    .btn-red {
+        background: var(--readmore-btn);
+        font-size: 14px;
+        padding: 12px 22px;
+    }
+
+    .btn-red:hover {
+        background: var(--readmore-hover);
+    }
 }
