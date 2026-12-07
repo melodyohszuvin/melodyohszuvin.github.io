@@ -70,37 +70,48 @@
     --p-size: 16px;
 
 
-
     /*Others*/
 
     --nav-size: 16px;
     --nav-line-height: 24px;
+    --nav-font-family: var(--font-heading);
 
     --eyebrow-size: 14px;
+    --eyebrow-font-family: var(--font-heading);
 
     --banner-subtitle-size: 57px;
+    --banner-subtitle-font-family: var(--font-heading);
 
     --banner-desc-size: 35px;
+    --banner-desc-font-family: var(--font-heading);
 
     --footer-bg-size: 250px;
+    --footer-bg-font-family: var(--font-heading);
 
     --stats-size: 95px;
+    --stats-font-family: var(--font-heading);
     /*For By the Numbers Section numbers*/
 
     --description-size: 14px;
     --description-line-height: 17px;
+    --description-font-family: var(--font-body);
 
     --button-size: 16px;
     --button-line-height: 19px;
+    --button-font-family: var(--font-heading);
 
     --footer-links-size: 16px;
+    --footer-links-font-family: var(--font-body);
 
     --dropdown-title-size: 35px;
+    --dropdown-title-font-family: var(--font-heading);
 
     --menu-item-size: 23px;
+    --menu-item-font-family: var(--font-heading);
     /*for the price oso*/
 
     --promo-title-size: 47px;
+    --promo-title-font-family: var(--font-heading);
 }
 
 /*btn-setting*/
