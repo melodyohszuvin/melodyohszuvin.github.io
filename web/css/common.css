@@ -46,6 +46,11 @@
     --border-line-break: #dfd4c9;
     --icon-box: #efeae5;
 
+    /*nav*/
+    --nav-light: #ffffff;
+    --nav-dark: var(--text-base);
+    --nav-hover: #f6b218;
+
     /*font-size*/
 
     /*Banner-Title*/
@@ -112,6 +117,32 @@
 
     --promo-title-size: 47px;
     --promo-title-font-family: var(--font-heading);
+}
+
+.menu-nav {
+    background: transparent;
+    color: var(--nav-color);
+
+    .menu-nav .nav-link:hover,
+    .menu-nav .nav-link.active {
+        color: var(--nav-hover);
+    }
+}
+
+.menu-nav-light {
+    --nav-color: var(--nav-light);
+}
+
+.menu-nav-dark {
+    --nav-color: var(--nav-darks);
+}
+
+.menu-nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 20px 80px;
 }
 
 /*btn-setting*/
