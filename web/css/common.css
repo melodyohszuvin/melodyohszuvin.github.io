@@ -31,9 +31,6 @@
     --field-placeholder-text: #928b85;
     --field-answer-text: #2A201D;
 
-    /*font-family*/
-    --font-heading: "Lilita One", sans-serif;
-    --font-body: "Rubik", sans-serif;
 
     /*btn*/
     --defalt-btn: #f6b218;
@@ -48,6 +45,10 @@
     --nav-light: #ffffff;
     --nav-dark: var(--text-base);
     --nav-hover: #f6b218;
+}
+
+body {
+    margin: 20px 70px;
 }
 
 .menu-nav {
@@ -67,7 +68,6 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 80px;
 }
 
 .menu-nav .logo img {
@@ -77,10 +77,10 @@
 
 }
 
-.nav-menu {
+.nav-middle {
     display: flex;
     align-items: center;
-    gap: 36px;
+    gap: 20px;
 }
 
 .menu-nav .nav-link {
@@ -112,6 +112,12 @@
 .menu-nav .nav-phone img {
     width: 24px;
     height: auto;
+}
+
+.hamburger-menu {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
 }
 
 /*btn-setting*/
@@ -157,4 +163,39 @@
 .btn-location:hover {
     color: var(--bg-default);
     background: var(--defalt-btn);
+}
+
+@media (max-width: 1280px) {
+
+    body {
+        margin: 20px 30px;
+    }
+
+    .nav-middle {
+        display: none;
+    }
+
+    .btn,
+    .btn-nav {
+        display: none;
+    }
+
+    .hamburger-menu {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        margin: 20px 20px;
+    }
+
+    .nav-right {
+
+        .nav-link,
+        .nav-phone {
+            display: none;
+        }
+    }
 }
