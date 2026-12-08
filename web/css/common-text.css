@@ -22,7 +22,56 @@
     --fs-banner-desc-tablet: 31px;
     --fs-banner-desc-mobile: 26px;
 
-    --fs-eyebrow: 14px;
+    --fs-eyebrow-heading: 14px;
+
+    --fs-display-title-desktop: 70px;
+    --fs-display-title-tablet: 36px;
+    --fs-display-title-mobile: 31px;
+
+    --fs-section-title-desktop: 57px;
+    --fs-section-title-tablet: 44px;
+    --fs-section-title-mobile: 36px;
+
+    --fs-title-desktop: 35px;
+    --fs-title-tablet: 22px;
+    --fs-title-mobile: 18px;
+
+    --fs-sub-title-desktop: 23px;
+    --fs-sub-title-tablet: 20px;
+    --fs-sub-title-mobile: 19px;
+
+    --fs-stats-desktop: 95px;
+    --fs-stats-tablet: 60px;
+    --fs-stats-mobile: 50px;
+
+    --promo-title-desktop: 47px;
+    --promo-title-tablet: 36px;
+    --promo-title-mobile: 31px;
+
+    --dropdown-title-desktop: 36px;
+    --dropdown-title-tablet: 28px;
+    --dropdown-title-mobile: 26px;
+
+    --menu-item-title-desktop: 23px;
+    --menu-item-title-tablet: 20px;
+    --menu-item-title-mobile: 20px;
+
+    --pharagraph-desktop: 16px;
+    --pharagraph-tablet: 16px;
+    --pharagraph-mobile: 15px;
+
+    --description-desktop: 14px;
+    --description-tablet: 14px;
+    --description-mobile: 14px;
+
+    --footer-bg-text-desktop: 250px;
+    --footer-bg-text-tablet: 226px;
+    --footer-bg-text-mobile: 132px;
+
+    --footer-links-desktop: 16px;
+    --footer-links-tablet: 16px;
+    --footer-links-mobile: 15px;
+
 
     /*line-height*/
     --lh-navigation-desktop: 24px;
@@ -40,6 +89,56 @@
     --lh-banner-desc-desktop: 39px;
     --lh-banner-desc-tablet: 35px;
     --lh-banner-desc-mobile: 35px;
+
+    --lh-eyebrow-heading: 14px;
+
+    --lh-display-title-desktop: 70px;
+    --lh-display-title-tablet: 40px;
+    --lh-display-title-mobile: 35px;
+
+    --lh-section-title-desktop: 63px;
+    --lh-section-title-tablet: 40px;
+    --lh-section-title-mobile: 39px;
+
+    --lh-title-desktop: 39px;
+    --lh-title-tablet: 26px;
+    --lh-title-mobile: 26px;
+
+    --lh-sub-title-desktop: 26px;
+    --lh-sub-title-tablet: 24px;
+    --lh-sub-title-mobile: 23px;
+
+    --lh-stats-desktop: 110px;
+    --lh-stats-tablet: 70px;
+    --lh-stats-mobile: 60px;
+
+    --lh-promo-title-desktop: 63px;
+    --lh-promo-title-tablet: 40px;
+    --lh-promo-title-mobile: 40px;
+
+    --lh-dropdown-title-desktop: 40px;
+    --lh-dropdown-title-tablet: 32px;
+    --lh-dropdown-title-mobile: 28px;
+
+    --lh-menu-item-title-desktop: 27px;
+    --lh-menu-item-title-tablet: 24px;
+    --lh-menu-item-title-mobile: 23px;
+
+    --lh-pharagraph-desktop: 26px;
+    --lh-pharagraph-tablet: 26px;
+    --lh-pharagraph-mobile: 24px;
+
+    --lh-description-desktop: 17px;
+    --lh-description-tablet: 17px;
+    --lh-description-mobile: 17px;
+
+    --lh-footer-bg-text-desktop: 280px;
+    --lh-footer-bg-text-tablet: 250px;
+    --lh-footer-bg-text-mobile: 150px;
+
+    --lh-footer-links-desktop: 26px;
+    --lh-footer-links-tablet: 26px;
+    --lh-footer-links-mobile: 24px;
 }
 
 h1,
@@ -49,6 +148,12 @@ h4,
 h5,
 h6 {
     font-family: var(--font-heading);
+}
+
+.nav-link {
+    font-family: var(--font-heading);
+    font-size: var(--fs-navigation-desktop);
+    line-height: var(--lh-navigation-desktop);
 }
 
 .banner-title {
@@ -69,156 +174,248 @@ h6 {
     line-height: var(--lh-banner-desc-desktop);
 }
 
-.nav-link {
-    font-family: var(--font-heading);
-    font-size: var(--fs-navigation-desktop);
-    line-height: var(--lh-navigation-desktop);
-}
-
 .eyebrow {
     font-family: var(--font-heading);
-    font-size: var(--fs-eyebrow-desktop);
+    font-size: var(--fs-eyebrow-heading);
+    line-height: var(--lh-eyebrow-heading);
+}
+
+.display-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-display-title-desktop);
+    line-height: var(--lh-display-title-desktop);
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-section-title-desktop);
+    line-height: var(--lh-section-title-desktop);
+}
+
+.sub-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-sub-title-desktop);
+    line-height: var(--lh-sub-title-desktop);
+}
+
+.stats {
+    font-family: var(--font-heading);
+    font-size: var(--fs-stats-desktop);
+    line-height: var(--lh-stats-desktop);
+}
+
+.promo-title {
+    font-family: var(--font-heading);
+    font-size: var(--promo-title-desktop);
+    line-height: var(--lh-promo-title-desktop);
+}
+
+.dropdown-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-dropdown-title-desktop);
+    line-height: var(--lh-dropdown-title-desktop);
+}
+
+.menu-item-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-menu-item-title-desktop);
+    line-height: var(--lh-menu-item-title-desktop);
+}
+
+p {
+    font-family: var(--font-body);
+    font-size: var(--pharagraph-desktop);
+    line-height: var(--lh-pharagraph-desktop);
+}
+
+.description {
+    font-family: var(--font-body);
+    font-size: var(--description-desktop);
+    line-height: var(--lh-description-desktop);
+}
+
+.footer-bg-text {
+    font-family: var(--font-heading);
+    font-size: var(--footer-bg-text-desktop);
+    line-height: var(--lh-footer-bg-text-desktop);
+}
+
+
+.footer-links {
+    font-family: var(--font-body);
+    font-size: var(--footer-links-desktop);
+    line-height: var(--lh-footer-links-desktop);
 }
 
 
 
 @media (max-width: 1024px) {
-    h1 {
-        font-size: 136px;
-    }
-
-    h2 {
-        font-size: 36px;
-    }
-
-    h3 {
-        font-size: 44px;
-    }
-
-    h4 {
-        font-size: 22px;
-    }
-
-    h5 {
-        font-size: 20px;
-    }
-
-    h6 {
-        font-size: 18px;
-    }
-
-    p {
-        font-size: 16px;
-    }
-
     .nav-link {
-        font-size: 23px;
-        line-height: 27px;
+        font-size: var(--fs-navigation-tablet);
+        line-height: var(--lh-navigation-tablet);
+    }
+
+    .banner-title {
+        font-size: var(--fs-banner-title-tablet);
+        line-height: var(--lh-banner-title-tablet);
     }
 
     .banner-subtitle {
-        font-size: 38px;
-        line-height: 48px;
+        font-size: var(--fs-banner-subtitle-tablet);
+        line-height: var(--lh-banner-subtitle-tablet);
     }
 
     .banner-desc {
-        font-size: 31px;
-        line-height: 35px;
+        font-size: var(--fs-banner-desc-tablet);
+        line-height: var(--lh-banner-desc-tablet);
     }
 
-    .footer-bg-text {
-        font-size: 226px;
+    .eyebrow {
+
+        font-size: var(--fs-eyebrow-heading);
+        line-height: var(--lh-eyebrow-heading);
+    }
+
+    .display-title {
+        font-size: var(--fs-display-title-tablet);
+        line-height: var(--lh-display-title-tablet);
+    }
+
+    .section-title {
+        font-size: var(--fs-section-title-tablet);
+        line-height: var(--lh-section-title-tablet);
+    }
+
+    .sub-title {
+        font-size: var(--fs-sub-title-tablet);
+        line-height: var(--lh-sub-title-tablet);
     }
 
     .stats {
-        font-size: 60px;
-    }
-
-    .btn {
-        line-height: 16px;
-    }
-
-    .dropdown-title {
-        font-size: 28px;
-    }
-
-    .menu-item-title {
-        font-size: 20px;
+        font-size: var(--fs-stats-tablet);
+        line-height: var(--lh-stats-tablet);
     }
 
     .promo-title {
-        font-size: 36px;
-        line-height: 40px;
+        font-size: var(--promo-title-tablet);
+        line-height: var(--lh-promo-title-tablet);
     }
+
+    .dropdown-title {
+        font-size: var(--fs-dropdown-title-tablet);
+        line-height: var(--lh-dropdown-title-tablet);
+    }
+
+    .menu-item-title {
+        font-size: var(--fs-menu-item-title-tablet);
+        line-height: var(--lh-menu-item-title-tablet);
+    }
+
+    p {
+        font-size: var(--pharagraph-tablet);
+        line-height: var(--lh-pharagraph-tablet);
+    }
+
+    .description {
+        font-size: var(--description-tablet);
+        line-height: var(--lh-description-tablet);
+    }
+
+    .footer-bg-text {
+        font-size: var(--footer-bg-text-tablet);
+        line-height: var(--lh-footer-bg-text-tablet);
+    }
+
+
+    .footer-links {
+        font-size: var(--footer-links-tablet);
+        line-height: var(--lh-footer-links-tablet);
+    }
+
 }
 
-@media (max-width: 767px) {
-    h1 {
-        font-size: 100px;
+
+
+@media (max-width: 765px) {
+    .nav-link {
+        font-size: var(--fs-navigation-mobile);
+        line-height: var(--lh-navigation-mobile);
     }
 
-    h2 {
-        font-size: 31px;
-    }
-
-    h3 {
-        font-size: 36px;
-    }
-
-    h4 {
-        font-size: 22px;
-    }
-
-    h5 {
-        font-size: 19px;
-    }
-
-    h6 {
-        font-size: 17px;
-    }
-
-    p {
-        font-size: 15px;
+    .banner-title {
+        font-size: var(--fs-banner-title-mobile);
+        line-height: var(--lh-banner-title-mobile);
     }
 
     .banner-subtitle {
-        font-size: 22px;
-        line-height: 25px;
+        font-size: var(--fs-banner-subtitle-mobile);
+        line-height: var(--lh-banner-subtitle-mobile);
     }
 
     .banner-desc {
-        font-size: 26px;
-        line-height: 35px;
+        font-size: var(--fs-banner-desc-mobile);
+        line-height: var(--lh-banner-desc-mobile);
     }
 
-    .footer-bg-text {
-        font-size: 132px;
+    .eyebrow {
+
+        font-size: var(--fs-eyebrow-heading);
+        line-height: var(--lh-eyebrow-heading);
+    }
+
+    .display-title {
+        font-size: var(--fs-display-title-mobile);
+        line-height: var(--lh-display-title-mobile);
+    }
+
+    .section-title {
+        font-size: var(--fs-section-title-mobile);
+        line-height: var(--lh-section-title-mobile);
+    }
+
+    .sub-title {
+        font-size: var(--fs-sub-title-mobile);
+        line-height: var(--lh-sub-title-mobile);
     }
 
     .stats {
-        font-size: 50px;
-    }
-
-    .btn {
-        font-size: 15px;
-        line-height: 19px;
-    }
-
-    .footer-link {
-        font-size: 15px;
-        line-height: 24px;
-    }
-
-    .dropdown-title {
-        font-size: 26px;
-    }
-
-    .menu-item-title {
-        font-size: 20px;
+        font-size: var(--fs-stats-mobile);
+        line-height: var(--lh-stats-mobile);
     }
 
     .promo-title {
-        font-size: 31px;
-        line-height: 35px;
+        font-size: var(--promo-title-mobile);
+        line-height: var(--lh-promo-title-mobile);
+    }
+
+    .dropdown-title {
+        font-size: var(--fs-dropdown-title-mobile);
+        line-height: var(--lh-dropdown-title-mobile);
+    }
+
+    .menu-item-title {
+        font-size: var(--fs-menu-item-title-mobile);
+        line-height: var(--lh-menu-item-title-mobile);
+    }
+
+    p {
+        font-size: var(--pharagraph-mobile);
+        line-height: var(--lh-pharagraph-mobile);
+    }
+
+    .description {
+        font-size: var(--description-mobile);
+        line-height: var(--lh-description-mobile);
+    }
+
+    .footer-bg-text {
+        font-size: var(--footer-bg-text-mobile);
+        line-height: var(--lh-footer-bg-text-mobile);
+    }
+
+
+    .footer-links {
+        font-size: var(--footer-links-mobile);
+        line-height: var(--lh-footer-links-mobile);
     }
 }
