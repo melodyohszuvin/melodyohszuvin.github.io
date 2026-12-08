@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    /*font-family*/
+    --font-heading: "Lilita One", sans-serif;
+    --font-body: "Rubik", sans-serif;
+
+    /*font-size*/
+    --fs-banner-title-desktop: 160px;
+    --fs-banner-title-tablet: 136px;
+    --fs-banner-title-mobile: 100px;
+
+    --fs-banner-subtitle-desktop: 57px;
+    --fs-banner-subtitle-tablet: 38px;
+    --fs-banner-subtitle-mobile: 22px;
+
+    --fs-banner-desc-desktop: 35px;
+    --fs-banner-desc-tablet: 31px;
+    --fs-banner-desc-mobile: 26px;
+
+    /*line-height*/
+    --lh-banner-title-desktop: 136px;
+    --lh-banner-title-tablet: 123px;
+    --lh-banner-title-mobile: 115px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+}
+
+.banner-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-banner-title-desktop);
+    line-height: var(--lh-banner-title-desktop);
+}
+
+
+/*Others*/
+
+.nav-link {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.eyebrow {
+    font-family: var(--font-heading);
+    font-size: 14px;
+}
+
+.banner-subtitle {
+    font-family: var(--font-heading);
+    font-size: 57px;
+    line-height: 63px;
+}
+
+.banner-desc {
+    font-family: var(--font-heading);
+    font-size: 35px;
+    line-height: 39px;
+}
+
+.footer-bg-text {
+    font-family: var(--font-heading);
+    font-size: 250px;
+}
+
+.stats {
+    font-family: var(--font-heading);
+    font-size: 95px;
+}
+
+.description {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.btn {
+    font-family: var(--font-heading);
+    font-size: 16px;
+    line-height: 19px;
+}
+
+.footer-link {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 26px;
+}
+
+.dropdown-title {
+    font-family: var(--font-heading);
+    font-size: 35px;
+}
+
+.menu-item-title {
+    font-family: var(--font-heading);
+    font-size: 23px;
+}
+
+.promo-title {
+    font-family: var(--font-heading);
+    font-size: 47px;
+    line-height: 52px;
+}
+
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 136px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    h3 {
+        font-size: 44px;
+    }
+
+    h4 {
+        font-size: 22px;
+    }
+
+    h5 {
+        font-size: 20px;
+    }
+
+    h6 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .nav-link {
+        font-size: 23px;
+        line-height: 27px;
+    }
+
+    .banner-subtitle {
+        font-size: 38px;
+        line-height: 48px;
+    }
+
+    .banner-desc {
+        font-size: 31px;
+        line-height: 35px;
+    }
+
+    .footer-bg-text {
+        font-size: 226px;
+    }
+
+    .stats {
+        font-size: 60px;
+    }
+
+    .btn {
+        line-height: 16px;
+    }
+
+    .dropdown-title {
+        font-size: 28px;
+    }
+
+    .menu-item-title {
+        font-size: 20px;
+    }
+
+    .promo-title {
+        font-size: 36px;
+        line-height: 40px;
+    }
+}
+
+@media (max-width: 767px) {
+    h1 {
+        font-size: 100px;
+    }
+
+    h2 {
+        font-size: 31px;
+    }
+
+    h3 {
+        font-size: 36px;
+    }
+
+    h4 {
+        font-size: 22px;
+    }
+
+    h5 {
+        font-size: 19px;
+    }
+
+    h6 {
+        font-size: 17px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .banner-subtitle {
+        font-size: 22px;
+        line-height: 25px;
+    }
+
+    .banner-desc {
+        font-size: 26px;
+        line-height: 35px;
+    }
+
+    .footer-bg-text {
+        font-size: 132px;
+    }
+
+    .stats {
+        font-size: 50px;
+    }
+
+    .btn {
+        font-size: 15px;
+        line-height: 19px;
+    }
+
+    .footer-link {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .dropdown-title {
+        font-size: 26px;
+    }
+
+    .menu-item-title {
+        font-size: 20px;
+    }
+
+    .promo-title {
+        font-size: 31px;
+        line-height: 35px;
+    }
+}
