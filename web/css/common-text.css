@@ -6,6 +6,10 @@
     --font-body: "Rubik", sans-serif;
 
     /*font-size*/
+    --fs-navigation-desktop: 16px;
+    --fs-navigation-tablet: 23px;
+    --fs-navigation-mobile: 23px;
+
     --fs-banner-title-desktop: 160px;
     --fs-banner-title-tablet: 136px;
     --fs-banner-title-mobile: 100px;
@@ -18,10 +22,24 @@
     --fs-banner-desc-tablet: 31px;
     --fs-banner-desc-mobile: 26px;
 
+    --fs-eyebrow: 14px;
+
     /*line-height*/
+    --lh-navigation-desktop: 24px;
+    --lh-navigation-tablet: 27px;
+    --lh-navigation-mobile: 27px;
+
     --lh-banner-title-desktop: 136px;
     --lh-banner-title-tablet: 123px;
     --lh-banner-title-mobile: 115px;
+
+    --lh-banner-subtitle-desktop: 63px;
+    --lh-banner-subtitle-tablet: 48px;
+    --lh-banner-subtitle-mobile: 25px;
+
+    --lh-banner-desc-desktop: 39px;
+    --lh-banner-desc-tablet: 35px;
+    --lh-banner-desc-mobile: 35px;
 }
 
 h1,
@@ -39,75 +57,30 @@ h6 {
     line-height: var(--lh-banner-title-desktop);
 }
 
+.banner-subtitle {
+    font-family: var(--font-heading);
+    font-size: var(--fs-banner-subtitle-desktop);
+    line-height: var(--lh-banner-subtitle-desktop);
+}
 
-/*Others*/
+.banner-desc {
+    font-family: var(--font-body);
+    font-size: var(--fs-banner-desc-desktop);
+    line-height: var(--lh-banner-desc-desktop);
+}
 
 .nav-link {
     font-family: var(--font-heading);
-    font-size: 16px;
-    line-height: 24px;
+    font-size: var(--fs-navigation-desktop);
+    line-height: var(--lh-navigation-desktop);
 }
 
 .eyebrow {
     font-family: var(--font-heading);
-    font-size: 14px;
+    font-size: var(--fs-eyebrow-desktop);
 }
 
-.banner-subtitle {
-    font-family: var(--font-heading);
-    font-size: 57px;
-    line-height: 63px;
-}
 
-.banner-desc {
-    font-family: var(--font-heading);
-    font-size: 35px;
-    line-height: 39px;
-}
-
-.footer-bg-text {
-    font-family: var(--font-heading);
-    font-size: 250px;
-}
-
-.stats {
-    font-family: var(--font-heading);
-    font-size: 95px;
-}
-
-.description {
-    font-family: var(--font-body);
-    font-size: 14px;
-    line-height: 17px;
-}
-
-.btn {
-    font-family: var(--font-heading);
-    font-size: 16px;
-    line-height: 19px;
-}
-
-.footer-link {
-    font-family: var(--font-body);
-    font-size: 16px;
-    line-height: 26px;
-}
-
-.dropdown-title {
-    font-family: var(--font-heading);
-    font-size: 35px;
-}
-
-.menu-item-title {
-    font-family: var(--font-heading);
-    font-size: 23px;
-}
-
-.promo-title {
-    font-family: var(--font-heading);
-    font-size: 47px;
-    line-height: 52px;
-}
 
 @media (max-width: 1024px) {
     h1 {
