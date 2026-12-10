@@ -47,8 +47,10 @@
     --nav-hover: #f6b218;
 }
 
-body {
-    margin: 20px 70px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 .menu-nav {

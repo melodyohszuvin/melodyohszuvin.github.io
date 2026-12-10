@@ -1,6 +1,7 @@
-body {
+.hero-banner {
     background-image: url("../images/background.jpg");
     color: var(--bg-default);
     text-align: center;
     min-height: 930px;
+    padding: 20px 70px;
 }
