@@ -1,3 +1,6 @@
 body {
-    background-color: var(--bg-banner-primary);
+    background-image: url("../images/background.jpg");
+    color: var(--bg-default);
+    text-align: center;
+    min-height: 930px;
 }
