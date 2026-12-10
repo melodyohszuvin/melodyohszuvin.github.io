@@ -5,3 +5,32 @@
     min-height: 930px;
     padding: 20px 70px;
 }
+
+.hero {
+    position: relative;
+}
+
+.section-title {
+    margin-top: 30px;
+}
+
+.hero-img-left,
+.hero-img-right {
+    position: absolute;
+    width: 20%;
+}
+
+.hero-img-left {
+    left: 8%;
+    top: 70%;
+}
+
+.hero-img-right {
+    right: 10%;
+    top: 15%;
+}
+
+.hero-content {
+    position: relative;
+    padding-top: 30vh;
+}
