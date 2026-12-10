@@ -114,3 +114,16 @@
     margin: 10px auto 0;
     max-width: 350px;
 }
+
+.enjoy-food {
+    background: var(--bg-default);
+}
+
+.enjoy-food .enjoy-food-content .eyebrow,
+.enjoy-food .enjoy-food-content .section-title {
+    text-transform: uppercase;
+}
+
+.enjoy-food-content p {
+    color: var(--text-paragraph);
+}
