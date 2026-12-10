@@ -44,33 +44,37 @@
     --fs-stats-tablet: 60px;
     --fs-stats-mobile: 50px;
 
-    --promo-title-desktop: 47px;
-    --promo-title-tablet: 36px;
-    --promo-title-mobile: 31px;
+    --fs-promo-title-desktop: 47px;
+    --fs-promo-title-tablet: 36px;
+    --fs-promo-title-mobile: 31px;
 
-    --dropdown-title-desktop: 36px;
-    --dropdown-title-tablet: 28px;
-    --dropdown-title-mobile: 26px;
+    --fs-dropdown-title-desktop: 36px;
+    --fs-dropdown-title-tablet: 28px;
+    --fs-dropdown-title-mobile: 26px;
 
-    --menu-item-title-desktop: 23px;
-    --menu-item-title-tablet: 20px;
-    --menu-item-title-mobile: 20px;
+    --fs-menu-item-title-desktop: 23px;
+    --fs-menu-item-title-tablet: 20px;
+    --fs-menu-item-title-mobile: 20px;
 
-    --pharagraph-desktop: 16px;
-    --pharagraph-tablet: 16px;
-    --pharagraph-mobile: 15px;
+    --fs-pharagraph-desktop: 16px;
+    --fs-pharagraph-tablet: 16px;
+    --fs-pharagraph-mobile: 15px;
 
-    --description-desktop: 14px;
-    --description-tablet: 14px;
-    --description-mobile: 14px;
+    --fs-description-desktop: 14px;
+    --fs-description-tablet: 14px;
+    --fs-description-mobile: 14px;
 
-    --footer-bg-text-desktop: 250px;
-    --footer-bg-text-tablet: 226px;
-    --footer-bg-text-mobile: 132px;
+    --fs-footer-bg-text-desktop: 250px;
+    --fs-footer-bg-text-tablet: 226px;
+    --fs-footer-bg-text-mobile: 132px;
 
-    --footer-links-desktop: 16px;
-    --footer-links-tablet: 16px;
-    --footer-links-mobile: 15px;
+    --fs-footer-links-desktop: 16px;
+    --fs-footer-links-tablet: 16px;
+    --fs-footer-links-mobile: 15px;
+
+    --fs-reviewer-name-desktop: 18px;
+    --fs-reviewer-name-tablet: 18px;
+    --fs-reviewer-name-mobile: 17px;
 
 
     /*line-height*/
@@ -139,6 +143,10 @@
     --lh-footer-links-desktop: 26px;
     --lh-footer-links-tablet: 26px;
     --lh-footer-links-mobile: 24px;
+
+    --lh-reviewer-name-desktop: 14px;
+    --lh-reviewer-name-tablet: 14px;
+    --lh-reviewer-name-mobile: 21px;
 }
 
 .nav-link {
@@ -215,27 +223,33 @@
 
 p {
     font-family: var(--font-body);
-    font-size: var(--pharagraph-desktop);
+    font-size: var(--fs-pharagraph-desktop);
     line-height: var(--lh-pharagraph-desktop);
 }
 
 .description {
     font-family: var(--font-body);
-    font-size: var(--description-desktop);
+    font-size: var(--fs-description-desktop);
     line-height: var(--lh-description-desktop);
 }
 
 .footer-bg-text {
     font-family: var(--font-heading);
-    font-size: var(--footer-bg-text-desktop);
+    font-size: var(--fs-footer-bg-text-desktop);
     line-height: var(--lh-footer-bg-text-desktop);
 }
 
 
 .footer-links {
     font-family: var(--font-body);
-    font-size: var(--footer-links-desktop);
+    font-size: var(--fs-footer-links-desktop);
     line-height: var(--lh-footer-links-desktop);
+}
+
+.review-name {
+    font-family: var(--font-heading);
+    font-size: var(--fs-reviewer-name-desktop);
+    line-height: var(--lh-reviewer-name-desktop);
 }
 
 @media (max-width: 1024px) {
@@ -285,7 +299,7 @@ p {
     }
 
     .promo-title {
-        font-size: var(--promo-title-tablet);
+        font-size: var(--fs-promo-title-tablet);
         line-height: var(--lh-promo-title-tablet);
     }
 
@@ -300,24 +314,29 @@ p {
     }
 
     p {
-        font-size: var(--pharagraph-tablet);
+        font-size: var(--fs-pharagraph-tablet);
         line-height: var(--lh-pharagraph-tablet);
     }
 
     .description {
-        font-size: var(--description-tablet);
+        font-size: var(--fs-description-tablet);
         line-height: var(--lh-description-tablet);
     }
 
     .footer-bg-text {
-        font-size: var(--footer-bg-text-tablet);
+        font-size: var(--fs-footer-bg-text-tablet);
         line-height: var(--lh-footer-bg-text-tablet);
     }
 
 
     .footer-links {
-        font-size: var(--footer-links-tablet);
+        font-size: var(--fs-footer-links-tablet);
         line-height: var(--lh-footer-links-tablet);
+    }
+
+    .review-name {
+        font-size: var(--fs-reviewer-name-tablet);
+        line-height: var(--lh-reviewer-name-tablet);
     }
 }
 
@@ -368,7 +387,7 @@ p {
     }
 
     .promo-title {
-        font-size: var(--promo-title-mobile);
+        font-size: var(--fs-promo-title-mobile);
         line-height: var(--lh-promo-title-mobile);
     }
 
@@ -383,22 +402,27 @@ p {
     }
 
     p {
-        font-size: var(--pharagraph-mobile);
+        font-size: var(--fs-pharagraph-mobile);
         line-height: var(--lh-pharagraph-mobile);
     }
 
     .description {
-        font-size: var(--description-mobile);
+        font-size: var(--fs-description-mobile);
         line-height: var(--lh-description-mobile);
     }
 
     .footer-bg-text {
-        font-size: var(--footer-bg-text-mobile);
+        font-size: var(--fs-footer-bg-text-mobile);
         line-height: var(--lh-footer-bg-text-mobile);
     }
 
     .footer-links {
-        font-size: var(--footer-links-mobile);
+        font-size: var(--fs-footer-links-mobile);
         line-height: var(--lh-footer-links-mobile);
+    }
+
+    .review-name {
+        font-size: var(--fs-reviewer-name-mobile);
+        line-height: var(--lh-reviewer-name-mobile);
     }
 }
