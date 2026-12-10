@@ -48,16 +48,23 @@
     align-items: center;
     gap: 30px;
     background: var(--bg-footer);
-    padding: 30px 0;
     overflow: hidden;
     white-space: nowrap;
     min-height: 180px;
 }
 
 .display-title {
-    color: var(--bg-default);
+    color: var(--banner-title);
 }
 
 .potato-img {
     width: 60px;
+}
+
+/*street-cuisine*/
+.street-cuisine {
+    background: var(--bg-default);
+    color: var(--text-primary);
+    text-transform: uppercase;
+    padding: 20px 70px;
 }
