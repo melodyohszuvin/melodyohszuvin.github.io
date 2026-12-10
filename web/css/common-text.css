@@ -168,7 +168,7 @@
 }
 
 .banner-desc {
-    font-family: var(--font-body);
+    font-family: var(--font-heading);
     font-size: var(--fs-banner-desc-desktop);
     line-height: var(--lh-banner-desc-desktop);
 }
@@ -183,6 +183,12 @@
     font-family: var(--font-heading);
     font-size: var(--fs-display-title-desktop);
     line-height: var(--lh-display-title-desktop);
+}
+
+.title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-title-desktop);
+    line-height: var(--lh-title-desktop);
 }
 
 .section-title {
@@ -288,6 +294,11 @@ p {
         line-height: var(--lh-section-title-tablet);
     }
 
+    .title {
+        font-size: var(--fs-title-tablet);
+        line-height: var(--lh-title-tablet);
+    }
+
     .sub-title {
         font-size: var(--fs-sub-title-tablet);
         line-height: var(--lh-sub-title-tablet);
@@ -374,6 +385,11 @@ p {
     .section-title {
         font-size: var(--fs-section-title-mobile);
         line-height: var(--lh-section-title-mobile);
+    }
+
+    .title {
+        font-size: var(--fs-title-mobile);
+        line-height: var(--lh-title-mobile);
     }
 
     .sub-title {

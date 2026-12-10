@@ -1,4 +1,43 @@
 body {
     background: var(--bg-default);
-    font-family: var(--font-body);
+    color: var(--text-base);
+}
+
+p {
+    color: var(--text-paragraph);
+}
+
+.banner-title {
+    color: var(--banner-title);
+}
+
+.hero {
+    background: var(--bg-banner-primary);
+    padding: 20px 70px;
+}
+
+.hero-content {
+    margin: 100px 0;
+    padding-top: 60px;
+    display: flex;
+    position: relative;
+    align-items: flex-end;
+
+    h1 {
+        position: absolute;
+        top: 0;
+        left: 0;
+    }
+
+    img {
+        border-radius: 40px;
+        margin-left: 490px;
+    }
+
+    .banner-desc {
+        position: relative;
+        color: var(--banner-title);
+        max-width: 460px;
+        margin: 0px 0px 84px -110px;
+    }
 }
