@@ -43,6 +43,7 @@
     width: 100%;
 }
 
+/*display-potato*/
 .display-potato {
     display: flex;
     align-items: center;
@@ -51,6 +52,7 @@
     overflow: hidden;
     white-space: nowrap;
     min-height: 180px;
+    justify-content: center
 }
 
 .display-title {
@@ -66,5 +68,49 @@
     background: var(--bg-default);
     color: var(--text-primary);
     text-transform: uppercase;
-    padding: 20px 70px;
+    padding: 80px 70px 100px 70px;
+    text-align: center;
+}
+
+.street-cuisine .eyebrow {
+    margin-bottom: 20px;
+}
+
+.street-cuisine .section-title {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.red-menuicon {
+    display: flex;
+    gap: 25px;
+    margin-top: 60px;
+}
+
+.red-menuicon>div {
+    flex: 1;
+    border: 1px solid var(--border-line-break);
+    padding: 100px 30px 60px;
+    text-align: center;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.potato-img {
+    width: 90px;
+    height: 100px;
+    display: block;
+    margin: 0 auto 10px;
+    object-fit: contain;
+}
+
+.street-potato .potato-img {
+    width: 100px;
+}
+
+.red-menuicon p {
+    text-transform: none;
+    color: var(--text-paragraph);
+    margin: 10px auto 0;
+    max-width: 350px;
 }
