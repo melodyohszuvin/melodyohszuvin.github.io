@@ -64,3 +64,33 @@ p {
         height: auto;
     }
 }
+
+.commitment {
+    display: flex;
+    padding: 90px 70px;
+    gap: 130px;
+
+    img {
+        width: 471px;
+        object-fit: cover;
+    }
+}
+
+.commitment-text {
+    margin: 100px 0;
+
+    h1,
+    p {
+        width: 640px;
+    }
+
+    p {
+        margin-top: 50px;
+    }
+}
+
+.line-break {
+    border-bottom: 1px solid var(--border-line-break);
+    margin: 0px 110px 0px 123px;
+    s
+}
