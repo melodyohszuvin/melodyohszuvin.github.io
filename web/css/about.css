@@ -159,6 +159,20 @@ p {
 .faq-question {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     background-color: var(--bg-location-menu);
     padding: 57px 48px;
+}
+
+.faq-icon {
+    display: flex;
+    flex: none;
+    justify-content: center;
+    align-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background-color: var(--icon-box);
+    font-size: 24px;
+    font-weight: bolder;
 }
