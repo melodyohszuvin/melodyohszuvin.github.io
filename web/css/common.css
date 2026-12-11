@@ -167,11 +167,6 @@
 }
 
 @media (max-width: 1280px) {
-
-    body {
-        margin: 20px 30px;
-    }
-
     .nav-middle {
         display: none;
     }
@@ -187,11 +182,6 @@
 }
 
 @media (max-width: 768px) {
-
-    body {
-        margin: 20px 20px;
-    }
-
     .nav-right {
 
         .nav-link,
