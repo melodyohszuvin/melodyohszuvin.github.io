@@ -41,3 +41,26 @@ p {
         margin: 0px 0px 84px -110px;
     }
 }
+
+.trusted {
+    display: flex;
+    padding: 55px 70px;
+    align-items: center;
+
+    h3 {
+        max-width: 150px;
+    }
+}
+
+.brands {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 150px;
+
+    img {
+        width: 180px;
+        height: auto;
+    }
+}
