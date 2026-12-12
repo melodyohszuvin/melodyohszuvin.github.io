@@ -182,9 +182,20 @@
 
 /*menu-section*/
 .menu-section {
+    justify-content: center;
+    display: flex;
     gap: 15px;
     background: var(--bg-default);
     padding: 40px 50px;
+}
+
+.menu {
+    max-width: 690px;
+    flex: 1;
+
+    .title {
+        color: var(--text-primary);
+    }
 }
 
 .menu .title {
@@ -210,7 +221,8 @@
     flex: 1;
 }
 
-.menu-section>.menu-item-title {
+.menu-section .menu .maindish-menu .menu-item-info .menu-item-title,
+.menu-section .menu .sides-menu .menu-item-info .menu-item-title {
     display: flex;
     justify-content: space-between;
     color: var(--text-primary);
