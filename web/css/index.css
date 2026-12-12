@@ -181,3 +181,42 @@
 }
 
 /*menu-section*/
+.menu-section {
+    gap: 15px;
+    background: var(--bg-default);
+    padding: 40px 50px;
+}
+
+.menu .title {
+    padding-bottom: 25px;
+    border-bottom: 4px double var(--text-primary);
+    margin-bottom: 30px;
+}
+
+.maindish-menu,
+.sides-menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.menu-item-img {
+    width: 70px;
+    height: auto;
+}
+
+.menu-item-info {
+    flex: 1;
+}
+
+.menu-section>.menu-item-title {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-primary);
+}
+
+.menu-item-info p {
+    color: var(--text-paragraph);
+    margin-top: 5px;
+}
