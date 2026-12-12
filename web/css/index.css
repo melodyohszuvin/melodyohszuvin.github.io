@@ -133,13 +133,13 @@
 }
 
 .enjoy-food-content .section-title {
-    margin-bottom: 35px;
+    margin-bottom: 20px;
 }
 
 .enjoy-food-content p {
     color: var(--text-paragraph);
     max-width: 550px;
-    margin-bottom: 20px;
+    margin-bottom: 40px;
 }
 
 .gathering {
@@ -147,4 +147,35 @@
     max-width: 750px;
     height: auto;
     display: block;
+}
+
+/*order-menu*/
+.mascot-img {
+    max-width: 350px;
+    position: absolute;
+    top: -150px;
+    right: 90px;
+}
+
+.order-menu {
+    background: var(--bg-default);
+    padding: 20px 70px;
+    position: relative;
+
+    .section-title {
+        color: var(--text-primary);
+        max-width: 1090px;
+        text-wrap: balance;
+    }
+
+    p {
+        color: var(--text-paragraph);
+        max-width: 600px;
+        margin-top: 20px;
+        margin-left: auto;
+    }
+
+    .highlight {
+        color: var(--text-highlight);
+    }
 }
