@@ -254,7 +254,6 @@ p {
     line-height: var(--lh-footer-bg-text-desktop);
 }
 
-
 .footer-links {
     font-family: var(--font-body);
     font-size: var(--fs-footer-links-desktop);

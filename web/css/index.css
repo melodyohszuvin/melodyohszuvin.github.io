@@ -295,3 +295,9 @@
     justify-content: space-between;
     align-items: flex-start;
 }
+
+.home-boxes2 {
+    position: absolute;
+    width: 100%;
+    background: var(--banner-title-promotion);
+}

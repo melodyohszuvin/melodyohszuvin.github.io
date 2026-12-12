@@ -31,7 +31,6 @@
     --field-placeholder-text: #928b85;
     --field-answer-text: #2A201D;
 
-
     /*btn*/
     --defalt-btn: #f6b218;
     --defalt-hover: #EBA70C;
@@ -53,6 +52,7 @@
     box-sizing: border-box;
 }
 
+/*header*/
 .menu-nav {
     background: transparent;
     color: var(--nav-color);
@@ -119,6 +119,48 @@
     display: none;
     font-size: 24px;
     cursor: pointer;
+}
+
+/*footer*/
+.footer {
+    background: var(--bg-footer);
+    padding: 120px 70px 20px;
+    font-family: var(--font-body);
+    line-height: 26px;
+}
+
+.footer-link {
+    color: var(--text-footer);
+}
+
+.footer-bg-text {
+    color: var(--text-terms-condition)
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-link,
+.footer-link a {
+    color: var(--text-footer);
+}
+
+.footer-link a {
+    display: block;
+    text-decoration: none;
+}
+
+.footer-bg-text {
+    margin-top: 100px;
+    text-align: center;
+    color: var(--text-terms-condition);
+}
+
+.footer-left {
+    display: flex;
+    gap: 80px;
 }
 
 /*btn-setting*/
