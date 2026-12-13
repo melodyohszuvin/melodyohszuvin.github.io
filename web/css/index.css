@@ -474,4 +474,31 @@
     .order-menu .section-title {
         text-wrap: wrap;
     }
+
+    .menu-section {
+        flex-direction: column;
+        gap: 50px;
+        padding: 0 30px 20px;
+    }
+
+    .menu .title {
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+
+    .maindish-menu,
+    .sides-menu {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 25px;
+    }
+
+    .menu-item-img {
+        width: 50px;
+        height: auto;
+    }
+
+    .menu-item-info {
+        width: 100%;
+    }
 }
