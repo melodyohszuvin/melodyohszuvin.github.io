@@ -257,4 +257,22 @@
             display: none;
         }
     }
+
+    .footer {
+        padding: 60px 30px 20px;
+    }
+
+    .footer-left {
+        flex-direction: column;
+    }
+
+    .footer-left .footer-link:nth-child(1),
+    .footer-left .footer-link:nth-child(2),
+    .footer-left .footer-link:nth-child(3) {
+        flex: none;
+    }
+
+    .footer-bg-text {
+        margin-top: 50px;
+    }
 }
