@@ -122,6 +122,11 @@
     gap: 80px;
 }
 
+.enjoy-food-content {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
 .enjoy-food .enjoy-food-content .eyebrow,
 .enjoy-food .enjoy-food-content .section-title {
     text-transform: uppercase;
@@ -143,22 +148,24 @@
 }
 
 .gathering {
-    width: 100%;
+    flex: 1 1 0;
+    min-width: 0;
     max-width: 750px;
     height: auto;
     display: block;
+    width: 100%;
 }
 
 .gathering-mobile {
     display: none;
 }
 
-
 /*order-menu*/
 .mascot-img {
+    width: 28vw;
     max-width: 350px;
     position: absolute;
-    top: -150px;
+    top: -100px;
     right: 90px;
 }
 
