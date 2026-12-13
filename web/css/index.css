@@ -342,4 +342,9 @@
     .order-menu p {
         margin-top: 30px;
     }
+
+    .menu-section {
+        gap: 30px;
+        padding: 0px 30px 40px;
+    }
 }
