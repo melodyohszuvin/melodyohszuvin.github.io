@@ -149,6 +149,11 @@
     display: block;
 }
 
+.gathering-mobile {
+    display: none;
+}
+
+
 /*order-menu*/
 .mascot-img {
     max-width: 350px;
@@ -410,5 +415,33 @@
     .potato-img {
         width: 60px;
         height: 60px;
+    }
+
+    .enjoy-food {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .gathering {
+        display: none;
+    }
+
+    .gathering-mobile {
+        display: block;
+        margin-bottom: 40px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .enjoy-food-content {
+        padding: 0 30px;
+    }
+
+    .enjoy-food-content .section-title {
+        max-width: 800px;
+    }
+
+    .enjoy-food-content p {
+        max-width: 1000px;
     }
 }
