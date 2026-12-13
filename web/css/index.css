@@ -301,3 +301,45 @@
     width: 100%;
     background: var(--banner-title-promotion);
 }
+
+@media (max-width: 1280px) {
+    .display-potato {
+        min-height: 120px;
+    }
+
+    .potato-img {
+        width: 55px;
+    }
+
+    .street-cuisine .section-title {
+        max-width: 450px;
+    }
+
+    .street-cuisine {
+        padding: 80px 30px 100px 30px;
+    }
+
+    .gathering {
+        width: 100%;
+        max-width: 630px;
+        height: auto;
+    }
+
+    .enjoy-food {
+        gap: 40px;
+    }
+
+    .order-menu {
+        padding: 90px 30px;
+    }
+
+    .mascot-img {
+        max-width: 350px;
+        top: -100px;
+        right: 90px;
+    }
+
+    .order-menu p {
+        margin-top: 30px;
+    }
+}
