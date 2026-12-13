@@ -215,8 +215,8 @@
         display: none;
     }
 
-    .btn,
-    .btn-nav {
+    .nav-right .btn,
+    .nav-right .btn-nav {
         display: none;
     }
 

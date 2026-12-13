@@ -444,4 +444,34 @@
     .enjoy-food-content p {
         max-width: 1000px;
     }
+
+    .enjoy-food-content .btn {
+        background: var(--defalt-btn);
+        padding: 18px 40px;
+        display: inline-block;
+    }
+
+    .enjoy-food-content .btn:hover {
+        background: var(--defalt-hover);
+    }
+
+    .mascot-img {
+        top: 0;
+        right: 10px;
+        width: 160px;
+    }
+
+    .order-menu .section-title,
+    .order-menu p {
+        margin-left: 0;
+    }
+
+    .order-menu p {
+        margin-top: 15px;
+        max-width: 900px;
+    }
+
+    .order-menu .section-title {
+        text-wrap: wrap;
+    }
 }
