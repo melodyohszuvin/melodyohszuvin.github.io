@@ -209,6 +209,8 @@
 }
 
 @media (max-width: 1280px) {
+
+    /*header*/
     .nav-middle {
         display: none;
     }
@@ -220,6 +222,30 @@
 
     .hamburger-menu {
         display: block;
+    }
+
+    /*footer*/
+    .footer {
+        padding: 80px 30px 20px;
+    }
+
+    .footer-info {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .footer-left {
+        display: flex;
+        gap: 20px;
+    }
+
+    .footer-left .footer-link:nth-child(1),
+    .footer-left .footer-link:nth-child(2) {
+        flex: 2;
+    }
+
+    .footer-left .footer-link:nth-child(3) {
+        flex: 1;
     }
 }
 
