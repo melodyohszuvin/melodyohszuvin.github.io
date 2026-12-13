@@ -366,3 +366,49 @@
         gap: 8px;
     }
 }
+
+@media (max-width: 768px) {
+    .display-potato {
+        min-height: 120px;
+    }
+
+    .hero-img-left,
+    .hero-img-right {
+        width: 30%;
+    }
+
+    .street-cuisine {
+        padding: 90px 30px;
+    }
+
+    .street-cuisine .red-menuicon .street-potato p,
+    .street-cuisine .red-menuicon .street-burger p,
+    .street-cuisine .red-menuicon .street-beverage p {
+        max-width: 470px;
+    }
+
+    .red-menuicon>div {
+        padding: 40px 30px;
+    }
+
+    .street-cuisine .section-title {
+        max-width: 600px;
+    }
+
+    .red-menuicon {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .street-potato,
+    .street-burger,
+    .street-beverage {
+        width: 100%;
+        padding: 30px 40px;
+    }
+
+    .potato-img {
+        width: 60px;
+        height: 60px;
+    }
+}
