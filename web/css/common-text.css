@@ -64,8 +64,8 @@
     --fs-description-tablet: 14px;
     --fs-description-mobile: 14px;
 
-    --fs-footer-bg-text-desktop: 250px;
-    --fs-footer-bg-text-tablet: 226px;
+    --fs-footer-bg-text-desktop: 18vw;
+    --fs-footer-bg-text-tablet: 18vw;
     --fs-footer-bg-text-mobile: 132px;
 
     --fs-footer-links-desktop: 16px;
@@ -75,7 +75,6 @@
     --fs-reviewer-name-desktop: 18px;
     --fs-reviewer-name-tablet: 18px;
     --fs-reviewer-name-mobile: 17px;
-
 
     /*line-height*/
     --lh-navigation-desktop: 24px;
