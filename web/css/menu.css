@@ -131,7 +131,7 @@
 /*wrap and tacos & drink*/
 .menu-category {
     background: var(--bg-default);
-    padding: 30px 70px;
+    padding: 30px 70px 100px 70px;
 }
 
 .category-drink {
@@ -187,4 +187,33 @@
 
 .category-card-info .menu-item-title:last-child {
     color: var(--text-highlight);
+}
+
+.ff-street {
+    position: relative;
+    height: 610px;
+    display: flex;
+    align-items: flex-end;
+    padding: 0 70px 30px;
+    box-sizing: border-box;
+}
+
+.order-img {
+    position: absolute;
+    inset: 0;
+}
+
+.order-img img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.ff-street .section-title {
+    position: relative;
+}
+
+.ff-street .section-title {
+    color: var(--banner-title);
+    max-width: 700px;
 }
