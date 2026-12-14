@@ -56,10 +56,16 @@
 .menu-nav {
     background: transparent;
     color: var(--nav-color);
+    padding: 0 70px;
+    min-height: 80px;
+    display: flex;
 }
 
 .menu-nav-light {
     --nav-color: var(--nav-light);
+    position: absolute;
+    width: 100%;
+    z-index: 10;
 }
 
 .menu-nav-dark {
@@ -70,6 +76,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
 }
 
 .menu-nav .logo img {
