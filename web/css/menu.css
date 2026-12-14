@@ -282,3 +282,28 @@
         max-width: none;
     }
 }
+
+@media (max-width: 768px) {
+    .hero-banner {
+        flex-direction: column-reverse;
+    }
+
+    .hero-banner .menu-hero-content p {
+        max-width: 600px;
+    }
+
+    .menu-hero-img {
+        height: 720px;
+        object-fit: cover;
+    }
+
+    .menu-hero-content {
+        padding: 70px 30px;
+    }
+
+    .starts {
+        max-width: 300px;
+        line-height: var(--lh-stats-mobile);
+        font-size: var(--fs-stats-mobile);
+    }
+}
