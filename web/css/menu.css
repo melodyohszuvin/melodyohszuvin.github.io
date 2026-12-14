@@ -29,3 +29,101 @@
 .menu-hero-img {
     max-width: 770px;
 }
+
+/*Menu*/
+.menu-page {
+    background: var(--bg-default);
+    padding: 130px 70px 60px;
+}
+
+.menu-page .section-title {
+    text-align: center;
+    color: var(--text-primary);
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+/*Main Dishes*/
+.menu-top {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu-top-img {
+    display: flex;
+    gap: 25px;
+}
+
+.menu-top-img img {
+    width: auto;
+    height: 550px;
+}
+
+.menu-top-list {
+    flex: 1;
+    min-width: 0px;
+    margin-left: 60px;
+}
+
+.menu-top-list .title,
+.truck-favorite .title {
+    color: var(--text-primary);
+    padding-bottom: 12px;
+    border-bottom: 4px double var(--text-primary);
+    margin-bottom: 30px;
+}
+
+.menu-food {
+    margin-bottom: 40px;
+}
+
+.menu-food .menu-item-title {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-primary);
+}
+
+.menu-food p {
+    color: var(--text-paragraph);
+}
+
+/*Truck Favorite*/
+.truck-favorite {
+    margin-top: 100px;
+}
+
+.truck-food {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.truck-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: var(--bg-card);
+    border-radius: 24px;
+    padding: 20px;
+    flex: 1 1 30%;
+}
+
+.truck-card img {
+    width: 80px;
+    height: auto;
+}
+
+.truck-card-info .menu-item-title {
+    color: var(--text-primary);
+}
+
+.truck-card-info p {
+    color: var(--text-paragraph);
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.truck-card-info .menu-item-title:last-child {
+    color: var(--text-highlight);
+}
