@@ -180,6 +180,10 @@
     object-fit: cover;
 }
 
+.category-img-mobile {
+    display: none;
+}
+
 .category-card-info {
     padding: 20px;
 }
@@ -344,5 +348,37 @@
 
     .truck-card-info {
         flex: 1;
+    }
+
+    .menu-category {
+        padding: 0px 30px 60px;
+    }
+
+    .category-img {
+        display: none;
+    }
+
+    .category-img-mobile {
+        display: block;
+    }
+
+    .category-food {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .wraps-and-tacos,
+    .drinks {
+        flex: none;
+        width: 100%;
+    }
+
+    .category-img img {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .category-card-info {
+        padding: 40px;
     }
 }
