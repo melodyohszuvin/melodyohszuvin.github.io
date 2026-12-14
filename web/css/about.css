@@ -71,7 +71,8 @@ p {
     gap: 130px;
 
     img {
-        width: 471px;
+        min-width: 471px;
+        max-width: auto;
         object-fit: cover;
     }
 }
@@ -81,7 +82,7 @@ p {
 
     h1,
     p {
-        width: 640px;
+        max-width: 640px;
     }
 
     p {
@@ -125,7 +126,7 @@ p {
 
     p {
         margin-top: 20px;
-        width: 620px;
+        max-width: 620px;
     }
 }
 
@@ -193,5 +194,26 @@ p {
                 margin-left: 25%;
             }
         }
+    }
+
+    .trusted {
+        flex-direction: column;
+        gap: 30px;
+        padding: 35px;
+
+        h3 {
+            max-width: none;
+        }
+    }
+
+    .brands {
+        width: 100%;
+        margin-left: 0;
+        justify-content: space-between;
+    }
+
+    .commitment {
+        gap: 110px;
+        padding: 30px;
     }
 }
