@@ -217,6 +217,10 @@
     inset: 0;
 }
 
+.order-img-m {
+    display: none;
+}
+
 .order-img img {
     width: 100%;
     height: 100%;
@@ -380,5 +384,27 @@
 
     .category-card-info {
         padding: 40px;
+    }
+
+    .order-img {
+        display: none;
+    }
+
+    .order-img-m {
+        display: block;
+    }
+
+    .order-img,
+    .order-img-m {
+        position: absolute;
+        inset: 0;
+    }
+
+    .order-img img,
+    .order-img-m img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
     }
 }
