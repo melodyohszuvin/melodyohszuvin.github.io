@@ -211,7 +211,7 @@ h6 {
     line-height: var(--lh-sub-title-desktop);
 }
 
-.stats {
+.starts {
     font-family: var(--font-heading);
     font-size: var(--fs-stats-desktop);
     line-height: var(--lh-stats-desktop);

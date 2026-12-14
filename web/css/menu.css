@@ -1,0 +1,31 @@
+.hero-banner {
+    display: flex;
+    min-height: 720px;
+    background: var(--banner-title-promotion);
+}
+
+.menu-hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px 70px;
+
+    .eyebrow {
+        margin-bottom: 10px;
+    }
+
+    .starts,
+    .eyebrow,
+    p {
+        color: var(--banner-title);
+    }
+
+    p {
+        max-width: 490px;
+        margin-top: 40px;
+    }
+}
+
+.menu-hero-img {
+    max-width: 770px;
+}
