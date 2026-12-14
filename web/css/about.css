@@ -14,10 +14,12 @@ p {
 .hero {
     background: var(--bg-banner-primary);
     padding: 20px 70px;
+    align-items: center;
 }
 
 .hero-content {
-    margin: 100px 0;
+    max-width: 1536px;
+    margin: 100px auto;
     padding-top: 60px;
     display: flex;
     position: relative;
@@ -30,8 +32,9 @@ p {
     }
 
     img {
+        object-fit: cover;
         border-radius: 40px;
-        margin-left: 490px;
+        margin-left: 30%;
     }
 
     .banner-desc {
@@ -133,6 +136,10 @@ p {
 .left {
     text-align: right;
     margin-left: 0;
+
+    p {
+        margin-left: auto;
+    }
 }
 
 .right {
@@ -210,14 +217,26 @@ p {
         width: 100%;
         margin-left: 0;
         justify-content: space-between;
+
+        img {
+            width: 15%;
+        }
     }
 
     .commitment {
         gap: 110px;
         padding: 30px;
+
+        img {
+            min-width: 0;
+            min-height: 0;
+        }
     }
 
     .journey {
+        padding-left: 50px;
+        padding-right: 50px;
+
         h1 {
             font-size: 28px;
         }
@@ -234,13 +253,14 @@ p {
         flex-direction: column;
         align-items: stretch;
         padding-top: 0;
-        margin: 45px 0;
+        margin: 145px 0 100px;
         padding-left: 30px;
         padding-right: 30px;
 
         h1 {
             position: static;
             text-align: center;
+            margin-bottom: 30px;
         }
 
         img {
@@ -248,7 +268,7 @@ p {
         }
 
         .banner-desc {
-            margin: 22px 6px;
+            margin: 40px 6px;
             max-width: none;
         }
     }
