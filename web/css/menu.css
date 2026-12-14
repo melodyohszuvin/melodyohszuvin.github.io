@@ -128,17 +128,22 @@
     color: var(--text-highlight);
 }
 
-/*wrap and tacos*/
+/*wrap and tacos & drink*/
 .menu-category {
     background: var(--bg-default);
-    padding: 40px 70px;
+    padding: 30px 70px;
+}
+
+.category-drink {
+    margin-top: 60px;
 }
 
 .category-img img {
     width: 100px;
 }
 
-.menu-category .title {
+.menu-category .title,
+.category-drink .title {
     text-align: center;
     color: var(--text-primary);
     border-bottom: 4px double var(--text-primary);
@@ -152,7 +157,8 @@
     gap: 14px;
 }
 
-.wraps-and-tacos {
+.wraps-and-tacos,
+.drinks {
     flex: 1;
     background: var(--bg-card);
     border-radius: 24px;
