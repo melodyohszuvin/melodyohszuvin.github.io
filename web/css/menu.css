@@ -306,4 +306,43 @@
         line-height: var(--lh-stats-mobile);
         font-size: var(--fs-stats-mobile);
     }
+
+    /*menu*/
+    .menu-top {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .menu-top-img {
+        gap: 14px;
+    }
+
+    .menu-top-img img {
+        height: 599px;
+    }
+
+    .menu-top-list {
+        width: 100%;
+    }
+
+    .truck-favorite {
+        margin-top: 40px;
+    }
+
+    .truck-card {
+        flex: 0 0 auto;
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        padding: 35px;
+    }
+
+    .truck-card img {
+        width: 70px;
+        height: auto;
+    }
+
+    .truck-card-info {
+        flex: 1;
+    }
 }
