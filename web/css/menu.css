@@ -180,6 +180,10 @@
     object-fit: cover;
 }
 
+.category-img-mobile {
+    display: none;
+}
+
 .category-card-info {
     padding: 20px;
 }
@@ -198,6 +202,7 @@
     color: var(--text-highlight);
 }
 
+/*fast food truck*/
 .ff-street {
     position: relative;
     height: 610px;
@@ -210,6 +215,10 @@
 .order-img {
     position: absolute;
     inset: 0;
+}
+
+.order-img-m {
+    display: none;
 }
 
 .order-img img {
@@ -225,4 +234,177 @@
 .ff-street .section-title {
     color: var(--banner-title);
     max-width: 700px;
+}
+
+@media (max-width: 1280px) {
+    .menu-hero-content {
+        padding: 20px 30px;
+    }
+
+    .menu-page {
+        padding: 130px 30px 60px;
+    }
+
+    .menu-hero-img {
+        object-fit: cover;
+    }
+
+    .menu-top-img img {
+        height: 470px;
+    }
+
+    .menu-top {
+        gap: 35px;
+    }
+
+    .truck-card {
+        flex: 0 0 calc(50% - 7px);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 40px;
+    }
+
+    .truck-card-info p {
+        margin: 6px 0 0;
+        order: 3;
+        width: 100%;
+    }
+
+    .truck-card-info {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .menu-category {
+        padding: 30px 30px 100px 30px;
+    }
+
+    .category-img img {
+        height: 280px;
+    }
+
+    .ff-street .section-title {
+        max-width: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-banner {
+        flex-direction: column-reverse;
+    }
+
+    .hero-banner .menu-hero-content p {
+        max-width: 600px;
+    }
+
+    .menu-hero-img {
+        height: 720px;
+        object-fit: cover;
+    }
+
+    .menu-hero-content {
+        padding: 70px 30px;
+    }
+
+    .starts {
+        max-width: 300px;
+        line-height: var(--lh-stats-mobile);
+        font-size: var(--fs-stats-mobile);
+    }
+
+    /*menu*/
+    .menu-top {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .menu-top-img {
+        gap: 14px;
+    }
+
+    .menu-top-img img {
+        height: 599px;
+    }
+
+    .menu-top-list {
+        width: 100%;
+    }
+
+    .truck-favorite {
+        margin-top: 40px;
+    }
+
+    .truck-card {
+        flex: 0 0 auto;
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        padding: 35px;
+    }
+
+    .truck-card img {
+        width: 70px;
+        height: auto;
+    }
+
+    .truck-card-info {
+        flex: 1;
+    }
+
+    .menu-category {
+        padding: 0px 30px 60px;
+    }
+
+    .category-img {
+        display: none;
+    }
+
+    .category-img-mobile {
+        display: block;
+    }
+
+    .category-food {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .wraps-and-tacos,
+    .drinks {
+        flex: none;
+        width: 100%;
+    }
+
+    .category-img img {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .category-card-info {
+        padding: 40px;
+    }
+
+    .order-img {
+        display: none;
+    }
+
+    .order-img-m {
+        display: block;
+    }
+
+    .order-img,
+    .order-img-m {
+        position: absolute;
+        inset: 0;
+    }
+
+    .order-img img,
+    .order-img-m img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
 }
