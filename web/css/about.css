@@ -183,16 +183,16 @@ p {
 
     .hero {
         padding: 20px 30px;
+    }
 
-        .hero-content {
+    .hero-content {
 
-            .banner-desc {
-                max-width: 380px;
-            }
+        .banner-desc {
+            max-width: 380px;
+        }
 
-            img {
-                margin-left: 25%;
-            }
+        img {
+            margin-left: 25%;
         }
     }
 
@@ -215,5 +215,32 @@ p {
     .commitment {
         gap: 110px;
         padding: 30px;
+    }
+}
+
+@media (max-width: 765px) {
+
+    .hero {
+        padding: 20px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: stretch;
+        padding-top: 0;
+        margin: 45px 0;
+
+        h1 {
+            position: static;
+            text-align: center;
+        }
+
+        img {
+            margin-left: 0px;
+        }
+
+        .banner-desc {
+            margin: 22px 6px;
+        }
     }
 }
