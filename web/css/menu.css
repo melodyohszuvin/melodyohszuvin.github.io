@@ -198,6 +198,7 @@
     color: var(--text-highlight);
 }
 
+/*fast food truck*/
 .ff-street {
     position: relative;
     height: 610px;
@@ -232,12 +233,20 @@
         padding: 20px 30px;
     }
 
+    .menu-page {
+        padding: 130px 30px 60px;
+    }
+
     .menu-hero-img {
         object-fit: cover;
     }
 
     .menu-top-img img {
         height: 470px;
+    }
+
+    .menu-top {
+        gap: 35px;
     }
 
     .truck-card {
@@ -259,5 +268,17 @@
         justify-content: space-between;
         align-items: center;
         width: 100%;
+    }
+
+    .menu-category {
+        padding: 30px 30px 100px 30px;
+    }
+
+    .category-img img {
+        height: 280px;
+    }
+
+    .ff-street .section-title {
+        max-width: none;
     }
 }
