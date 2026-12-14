@@ -127,3 +127,11 @@
 .truck-card-info .menu-item-title:last-child {
     color: var(--text-highlight);
 }
+
+.menu-category {
+    background: var(--bg-default);
+}
+
+.category-img img {
+    width: 100px;
+}
