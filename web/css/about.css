@@ -3,6 +3,10 @@ body {
     color: var(--text-base);
 }
 
+.menu-nav {
+    background-color: var(--bg-banner-primary);
+}
+
 p {
     color: var(--text-paragraph);
 }

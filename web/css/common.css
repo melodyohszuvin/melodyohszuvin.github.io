@@ -64,9 +64,7 @@
 
 .menu-nav-light {
     --nav-color: var(--nav-light);
-    position: absolute;
     width: 100%;
-    z-index: 10;
 }
 
 .menu-nav-dark {

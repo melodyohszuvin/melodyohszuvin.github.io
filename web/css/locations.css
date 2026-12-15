@@ -35,6 +35,7 @@ body {
     width: 960px;
 
     .info {
+        margin-bottom: 50px;
         display: flex;
         flex-direction: row;
         gap: 15px;
