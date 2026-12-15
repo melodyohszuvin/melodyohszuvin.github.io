@@ -1,0 +1,65 @@
+body {
+    background: var(--bg-location-menu);
+    color: var(--text-base);
+}
+
+.truck-locations {
+    padding: 130px;
+}
+
+.locations {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 50px;
+    align-items: flex-start;
+}
+
+.location-tabs {}
+
+.tabs {
+    margin-top: 10px;
+    ;
+    width: 300px;
+    background-color: var(--bg-default);
+    padding: 20px 25px;
+
+    h2 {
+        text-transform: uppercase;
+    }
+}
+
+.location-info {
+    background-color: var(--bg-default);
+    padding: 40px;
+    width: 960px;
+
+    .info {
+        display: flex;
+        flex-direction: row;
+        gap: 15px;
+        align-items: flex-start;
+
+        .label {
+            color: #969696;
+        }
+
+        .info-text {
+            margin-top: 15px;
+        }
+    }
+
+    .icon {
+        display: flex;
+        background-color: var(--bg-location-menu);
+        justify-content: center;
+        align-items: center;
+        width: 50px;
+        padding: 12px;
+
+        img {
+            width: 27px;
+            height: auto;
+        }
+    }
+}
