@@ -189,7 +189,7 @@
 }
 
 .btn:hover,
-.btn-nav {
+.btn-nav:hover {
     background: var(--defalt-hover);
 }
 
