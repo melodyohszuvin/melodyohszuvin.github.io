@@ -21,6 +21,14 @@ body {
     width: 50%;
 }
 
+.news-content .news-left .description {
+    color: var(--text-paragraph);
+}
+
+.news-container {
+    color: var(--text-subtitle);
+}
+
 .news-left {
     display: flex;
     gap: 40px;
