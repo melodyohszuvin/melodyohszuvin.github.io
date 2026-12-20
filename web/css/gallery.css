@@ -49,9 +49,14 @@ body {
     max-width: 350px;
 }
 
+.news-content:last-child {
+    border-bottom: none;
+}
+
 .feature {
-    padding: 20px 70px;
+    margin: 40px 70px 120px 70px;
     display: flex;
+    border: 1px solid var(--border-line-break);
 }
 
 .feature-card img {
@@ -61,6 +66,12 @@ body {
 
 .feature-card {
     width: 25%;
+    padding: 40px;
+    border-right: 1px solid var(--border-line-break);
+}
+
+.feature-card:last-child {
+    border-right: none;
 }
 
 .feature-card .sub-title {
