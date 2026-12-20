@@ -48,3 +48,27 @@ body {
 .news-right .sub-title {
     max-width: 350px;
 }
+
+.feature {
+    padding: 20px 70px;
+    display: flex;
+}
+
+.feature-card img {
+    width: auto;
+    height: 60px;
+}
+
+.feature-card {
+    width: 25%;
+}
+
+.feature-card .sub-title {
+    color: var(--text-subtitle);
+    text-transform: uppercase;
+}
+
+.feature-card p {
+    color: var(--text-paragraph);
+    max-width: 240px;
+}
