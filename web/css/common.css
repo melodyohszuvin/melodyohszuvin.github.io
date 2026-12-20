@@ -121,6 +121,10 @@
     height: auto;
 }
 
+.menu-nav-dark .nav-phone img {
+    filter: invert(1);
+}
+
 .hamburger-menu {
     display: none;
     font-size: 24px;
