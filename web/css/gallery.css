@@ -1,0 +1,7 @@
+body {
+    background-color: var(--bg-default);
+}
+
+.news {
+    text-transform: uppercase;
+}

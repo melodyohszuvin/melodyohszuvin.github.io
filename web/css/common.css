@@ -33,6 +33,7 @@
     --field-answer-text: #2A201D;
 
     /*btn*/
+    --text-btn: #ffffff;
     --defalt-btn: #f6b218;
     --defalt-hover: #EBA70C;
     --readmore-btn: #ca2f06;
@@ -183,6 +184,7 @@
     background: var(--defalt-btn);
     font-size: 16px;
     padding: 18px 40px;
+    text-transform: uppercase;
 }
 
 .btn-nav {
