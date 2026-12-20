@@ -2,6 +2,7 @@ body {
     background-color: var(--bg-default);
 }
 
+/*news*/
 .news {
     text-transform: uppercase;
     padding: 20px 70px;
@@ -53,6 +54,7 @@ body {
     border-bottom: none;
 }
 
+/*feature*/
 .feature {
     margin: 40px 70px 120px 70px;
     display: flex;
@@ -62,6 +64,7 @@ body {
 .feature-card img {
     width: auto;
     height: 60px;
+    margin-bottom: 20px;
 }
 
 .feature-card {
@@ -81,5 +84,21 @@ body {
 
 .feature-card p {
     color: var(--text-paragraph);
-    max-width: 240px;
+}
+
+/*guest-story*/
+.guest-story {
+    padding: 20px 70px;
+}
+
+.story {
+    display: flex;
+}
+
+.story-content {
+    display: column;
+}
+
+.guest-content .story .story-content {
+    background-color: var(--bg-location-menu);
 }
