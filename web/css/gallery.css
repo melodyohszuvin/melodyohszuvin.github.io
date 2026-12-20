@@ -4,4 +4,39 @@ body {
 
 .news {
     text-transform: uppercase;
+    padding: 20px 70px;
+}
+
+.news_head,
+.news-content {
+    display: flex;
+    border-bottom: 1px solid var(--border-line-break);
+    padding: 30px 0;
+}
+
+.news-left,
+.news_head .eyebrow,
+.news-right,
+.news_head .section-title {
+    width: 50%;
+}
+
+.news-left {
+    display: flex;
+    gap: 40px;
+}
+
+.news-left img {
+    width: 213px;
+    aspect-ratio: 4/2;
+}
+
+.news-right {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.news-right .sub-title {
+    max-width: 350px;
 }
