@@ -144,10 +144,6 @@ body {
     margin-bottom: 40px;
 }
 
-.starts {
-    margin-left: 20px;
-}
-
 .number-intro {
     width: 50%;
 }
@@ -199,6 +195,11 @@ body {
         border-bottom: none;
     }
 
+    .news,
+    .number {
+        padding: 40px 30px;
+    }
+
     .story img {
         width: 50%;
         aspect-ratio: 4 / 3;
@@ -206,6 +207,17 @@ body {
 
     .story-content {
         padding: 30px;
+    }
+
+    .news,
+    .guest-story,
+    .number {
+        padding: 40px 30px 60px 30px;
+    }
+
+    .starts {
+        font-size: var(--fs-stats-tablet);
+        line-height: var(--lh-stats-tablet);
     }
 
     .number-img img {
