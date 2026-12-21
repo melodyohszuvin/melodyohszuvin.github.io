@@ -203,6 +203,7 @@ body {
     .story img {
         width: 50%;
         aspect-ratio: 4 / 3;
+        height: 330px;
     }
 
     .story-content {
@@ -222,5 +223,34 @@ body {
 
     .number-img img {
         height: 560px;
+    }
+}
+
+@media (max-width: 765px) {
+    .news {
+        padding: 20px;
+    }
+
+    .news_head,
+    .news-content,
+    .news-left,
+    .news-right {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .news-left,
+    .news-right,
+    .news_head .eyebrow,
+    .news_head .section-title {
+        width: 100%;
+    }
+
+    .news-left img {
+        width: 100%;
+    }
+
+    .news-right .sub-title {
+        max-width: none;
     }
 }
