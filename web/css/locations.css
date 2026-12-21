@@ -208,3 +208,29 @@ input {
     font-family: var(--font-heading);
     font-size: 20px;
 }
+
+@media (max-width: 1280px) {
+    .truck-locations {
+        padding: 90px 50px;
+    }
+
+    .before {
+        padding: 10px 50px 100px;
+    }
+
+    .pop-up {
+        padding: 10px 50px 90px;
+    }
+
+    .book-event {
+        padding: 70px 50px;
+    }
+
+    .quote {
+        margin: auto 50px;
+    }
+
+    .quote-form {
+        width: 605px;
+    }
+}
