@@ -159,4 +159,35 @@ body {
     background-repeat: no-repeat;
     height: 100%;
     margin: 0 70px;
+
+    display: flex;
+    justify-content: flex-end;
+}
+
+.quote-form {
+    width: 725px;
+    background-color: var(--bg-default);
+    margin: 80px 50px;
+    padding: 25px 40px;
+    border-radius: 20px;
+
+    h1 {
+        text-transform: uppercase;
+        margin-bottom: 30px;
+    }
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 15px;
+
+    input {
+        padding: 15px;
+        background-color: transparent;
+        color: var(--field-answer-text);
+        font-family: var(--font-body);
+        border: 1px solid var(--border-line-break);
+    }
 }
