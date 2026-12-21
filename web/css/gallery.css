@@ -199,4 +199,16 @@ body {
         border-bottom: none;
     }
 
+    .story img {
+        width: 50%;
+        aspect-ratio: 4 / 3;
+    }
+
+    .story-content {
+        padding: 30px;
+    }
+
+    .number-img img {
+        height: 560px;
+    }
 }
