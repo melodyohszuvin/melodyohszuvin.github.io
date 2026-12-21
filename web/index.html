@@ -53,7 +53,7 @@
         <img class="boxes" src="images/boxes.png" alt="Boxes">
     </div>
 
-    <div class="display-potato">
+    <!--<div class="display-potato">
         <img class="potato-img" src="images/potato.png" alt="potato-icon">
         <span class="display-title">STREET FOOD</span>
         <img class="potato-img" src="images/potato.png" alt="potato-icon">
@@ -63,9 +63,9 @@
 
         <span class="display-title">STREET FOOD</span>
         <img class="potato-img" src="images/potato.png" alt="potato-icon">
+    </div>-->
 
-        <span class="display-title">EAT FAST</span>
-    </div>
+    <div class="display-title"></div>
 
     <div class="street-cuisine">
         <div class="eyebrow">Savor the best in street cuisine</div>
@@ -289,6 +289,13 @@
             opacity: 0,
             duration: 2.5,
             ease: "power2.out"
+        });
+
+        gsap.to(".display-title", {
+            backgroundPosition: "-1996px 0",
+            duration: 25,
+            repeat: -1,
+            ease: "none"
         });
     </script>
 </body>
