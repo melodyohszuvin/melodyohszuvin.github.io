@@ -82,7 +82,7 @@ body {
 }
 
 .before {
-    padding: 100px 70px;
+    padding: 10px 70px 130px;
 
     h1 {
         text-transform: uppercase;
@@ -115,4 +115,26 @@ body {
     background-color: var(--bg-location-menu);
     font-size: 24px;
     font-weight: bolder;
+}
+
+.pop-up {
+    padding: 10px 70px;
+}
+
+.midnight {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 75px;
+}
+
+.midnight-text {
+    h1 {
+        width: 80%;
+    }
+}
+
+.line-break {
+    border-bottom: 1px solid var(--border-line-break);
+    margin: 0px 110px;
 }
