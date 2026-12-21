@@ -253,4 +253,26 @@ body {
     .news-right .sub-title {
         max-width: none;
     }
+
+    .feature {
+        margin: 20px 20px 40px 20px;
+    }
+
+    .feature-card {
+        width: 100%;
+    }
+
+    .feature-card:nth-child(1),
+    .feature-card:nth-child(2),
+    .feature-card:nth-child(3) {
+        border-right: none;
+    }
+
+    .feature-card:nth-child(3) {
+        border-bottom: 1px solid var(--border-line-break);
+    }
+
+    .feature-card {
+        padding: 30px;
+    }
 }
