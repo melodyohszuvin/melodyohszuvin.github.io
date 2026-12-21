@@ -118,7 +118,7 @@ body {
 }
 
 .pop-up {
-    padding: 10px 70px;
+    padding: 10px 70px 85px;
 }
 
 .midnight {
@@ -137,4 +137,16 @@ body {
 .line-break {
     border-bottom: 1px solid var(--border-line-break);
     margin: 0px 110px;
+}
+
+.book-event {
+    padding: 75px 70px;
+
+    h1 {
+        margin: 20px 0;
+    }
+
+    p {
+        width: 65%;
+    }
 }
