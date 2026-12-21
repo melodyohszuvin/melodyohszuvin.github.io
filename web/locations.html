@@ -151,14 +151,51 @@
             <h1 class="dropdown-title">Request a quote</h1>
 
             <form action="/action_page.php">
+
                 <div class="field">
-                    <label class="review-name" for="name">Name:</label>
+                    <label class="review-name" for="name">Name</label>
                     <input type="text" id="name" name="name" placeholder="Name">
                 </div>
 
-                <label for="lname">Last name:</label><br>
-                <input type="text" id="lname" name="lname" value="Doe"><br><br>
-                <input type="submit" value="Submit">
+                <div class="field">
+                    <label class="review-name" for="email">Email</label>
+                    <input type="text" id="email" email="email" placeholder="Email">
+                </div>
+
+                <div class="field-row">
+
+                    <div class="field">
+                        <label class="review-name" for="Contact">Contact</label>
+                        <input type="number" id="contact" contact="contact" placeholder="Contact">
+                    </div>
+
+                    <div class="field">
+                        <label class="review-name" for="email">Event Date</label>
+                        <input type="date" id="event-date" event-date="event-date" placeholder="DD/MM/YY">
+                    </div>
+
+                </div>
+
+                <div class="field-row">
+
+                    <div class="field">
+                        <label class="review-name" for="event-type">Event Type</label>
+                        <input type="text" id="event-type" event-type="event-type" placeholder="Event Type">
+                    </div>
+
+                    <div class="field">
+                        <label class="review-name" for="email">Estimated Guest Count</label>
+                        <input type="number" id="guests" guests="guests" placeholder="40-60 Guests">
+                    </div>
+
+                </div>
+
+                <div class="field">
+                    <label class="review-name" for="location">Event Location</label>
+                    <input type="text" id="location" location="location" placeholder="Event Location">
+                </div>
+
+                <input class="submit" type="submit" value="Submit">
             </form>
         </div>
     </div>
