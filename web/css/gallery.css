@@ -330,4 +330,25 @@ body {
     .number-item .review-name {
         text-transform: uppercase;
     }
+
+    .number-img {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .big-img,
+    .normal-img {
+        width: 100%;
+    }
+
+    .number-img img {
+        height: auto;
+        aspect-ratio: 7 / 4;
+    }
+
+    .news,
+    .guest-story,
+    .number {
+        padding: 40px 30px 40px 30px;
+    }
 }
