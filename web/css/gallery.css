@@ -178,3 +178,25 @@ body {
     height: 700px;
     object-fit: cover;
 }
+
+@media (max-width: 1280px) {
+    .feature {
+        flex-wrap: wrap;
+        margin: 40px 30px 80px 30px;
+    }
+
+    .feature-card {
+        width: 50%;
+        border-bottom: 1px solid var(--border-line-break);
+    }
+
+    .feature-card:nth-child(2) {
+        border-right: none;
+    }
+
+    .feature-card:nth-child(3),
+    .feature-card:nth-child(4) {
+        border-bottom: none;
+    }
+
+}
