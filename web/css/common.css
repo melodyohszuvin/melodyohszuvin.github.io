@@ -91,7 +91,7 @@
     gap: 20px;
 }
 
-.menu-nav .nav-link {
+.nav-link {
     font-family: var(--font-heading);
     font-size: 16px;
     line-height: 24px;
@@ -100,8 +100,8 @@
     color: var(--nav-color);
 }
 
-.menu-nav .nav-link.active,
-.menu-nav .nav-link:hover {
+.nav-link.active,
+.nav-link:hover {
     color: var(--nav-hover);
 }
 
@@ -111,13 +111,13 @@
     gap: 32px;
 }
 
-.menu-nav .nav-phone {
+.nav-phone {
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
-.menu-nav .nav-phone img {
+.nav-phone img {
     width: 24px;
     height: auto;
 }

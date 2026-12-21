@@ -29,7 +29,8 @@ body {
     }
 }
 
-.tabs-active {
+.tabs-active,
+.tabs:hover {
     background-color: var(--defalt-btn);
     color: var(--text-btn);
 }
@@ -78,4 +79,40 @@ body {
         width: 100%;
         object-fit: contain;
     }
+}
+
+.before {
+    padding: 100px 70px;
+
+    h1 {
+        text-transform: uppercase;
+    }
+}
+
+.before-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 80px;
+}
+
+.before-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--bg-default);
+    padding: 57px 48px;
+}
+
+.before-icon {
+    display: flex;
+    flex: none;
+    justify-content: center;
+    align-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background-color: var(--bg-location-menu);
+    font-size: 24px;
+    font-weight: bolder;
 }

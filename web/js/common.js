@@ -10,6 +10,6 @@ toggleButton.addEventListener("click", () => {
         toggleButton.style.color = "var(--nav-light)"
     } else {
         toggleButton.innerHTML = "&#9776;"; // ☰ (hamburger)
-        toggleButton.style.color = "var(--nav-dark)"
+        toggleButton.style.color = ""
     }
 });
