@@ -29,10 +29,18 @@ body {
     }
 }
 
+.tabs-active {
+    background-color: var(--defalt-btn);
+    color: var(--text-btn);
+}
+
 .location-info {
     background-color: var(--bg-default);
     padding: 40px;
     width: 960px;
+
+    display: flex;
+    flex-direction: column;
 
     .info {
         margin-bottom: 50px;
@@ -62,5 +70,12 @@ body {
             width: 27px;
             height: auto;
         }
+    }
+}
+
+.location-img {
+    img {
+        width: 100%;
+        object-fit: contain;
     }
 }
