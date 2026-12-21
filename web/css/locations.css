@@ -147,6 +147,16 @@ body {
     }
 
     p {
+        color: var(--text-paragraph);
         width: 65%;
     }
+}
+
+.quote {
+    background-image: url(/web/images/quote-bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+    margin: 0 70px;
 }
