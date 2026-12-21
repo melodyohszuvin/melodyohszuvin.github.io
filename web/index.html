@@ -41,7 +41,7 @@
     </div>
 
     <div class="hero-banner">
-        <div class="hero">
+        <div class="hero" id="hero">
             <img class="hero-img-left" src="images/fried-potato.jpg" alt="Fried Potato">
             <img class="hero-img-right" src="images/burger.jpg" alt="Burger">
 
@@ -53,7 +53,7 @@
         <img class="boxes" src="images/boxes.png" alt="Boxes">
     </div>
 
-    <div class="display-potato">
+    <!--<div class="display-potato">
         <img class="potato-img" src="images/potato.png" alt="potato-icon">
         <span class="display-title">STREET FOOD</span>
         <img class="potato-img" src="images/potato.png" alt="potato-icon">
@@ -63,9 +63,9 @@
 
         <span class="display-title">STREET FOOD</span>
         <img class="potato-img" src="images/potato.png" alt="potato-icon">
+    </div>-->
 
-        <span class="display-title">EAT FAST</span>
-    </div>
+    <div class="display-title"></div>
 
     <div class="street-cuisine">
         <div class="eyebrow">Savor the best in street cuisine</div>
@@ -276,9 +276,28 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
-    <script src="js/index.js"></script>
     <script src="js/common.js"></script>
 
+    <script>
+        gsap.from("#hero", {
+            scrollTrigger: {
+                trigger: ".hero-banner",
+                start: "top center",
+                markers: true
+            },
+            y: 10,
+            opacity: 0,
+            duration: 2.5,
+            ease: "power2.out"
+        });
+
+        gsap.to(".display-title", {
+            backgroundPosition: "-1996px 0",
+            duration: 25,
+            repeat: -1,
+            ease: "none"
+        });
+    </script>
 </body>
 
 </html>

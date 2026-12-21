@@ -44,6 +44,7 @@
 }
 
 /*display-potato*/
+/*
 .display-potato {
     display: flex;
     align-items: center;
@@ -54,9 +55,15 @@
     min-height: 180px;
     justify-content: center
 }
+*/
 
 .display-title {
-    color: var(--banner-title);
+    width: 100%;
+    height: 180px;
+    background-image: url("../images/streetfood-and-eatfast.png");
+    background-repeat: repeat-x;
+    background-size: 2099px 180px;
+    background-position: 0 0;
 }
 
 .potato-img {

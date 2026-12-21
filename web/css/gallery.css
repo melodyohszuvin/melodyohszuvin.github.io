@@ -297,4 +297,58 @@ body {
         gap: 25px;
         height: 230px;
     }
+
+    .number .number-top .description {
+        max-width: none;
+    }
+
+    .starts {
+        font-size: var(--fs-stats-mobile);
+        line-height: var(--lh-stats-mobile);
+    }
+
+    .number-item {
+        width: 50%;
+    }
+
+    .number-top,
+    .number-row {
+        flex-wrap: wrap;
+        margin-bottom: 0;
+    }
+
+    .number-intro,
+    .number-img {
+        width: 100%;
+    }
+
+    .number-intro,
+    .number-item {
+        margin-bottom: 40px;
+    }
+
+    .number-item .review-name {
+        text-transform: uppercase;
+    }
+
+    .number-img {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .big-img,
+    .normal-img {
+        width: 100%;
+    }
+
+    .number-img img {
+        height: auto;
+        aspect-ratio: 7 / 4;
+    }
+
+    .news,
+    .guest-story,
+    .number {
+        padding: 40px 30px 40px 30px;
+    }
 }
