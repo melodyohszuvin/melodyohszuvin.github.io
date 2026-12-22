@@ -167,7 +167,7 @@ body {
 
     p {
         color: var(--text-paragraph);
-        width: 65%;
+        width: 80%;
     }
 }
 
@@ -362,6 +362,15 @@ input {
 
     .quote-form {
         margin: 0;
+        padding: 10px 20px;
         width: 100%;
+    }
+
+    input {
+        padding: 10px;
+    }
+
+    .field-row {
+        gap: 10px;
     }
 }
