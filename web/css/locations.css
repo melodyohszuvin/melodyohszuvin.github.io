@@ -89,6 +89,7 @@ body {
 
     .location-info {
         width: 100%;
+        margin-top: 25px;
     }
 }
 
@@ -146,7 +147,7 @@ body {
 }
 
 .line-break {
-    border-bottom: 1px solid var(--border-line-break);
+    border-bottom: 2px solid var(--border-line-break);
     margin: 0px 110px;
 }
 
@@ -247,6 +248,11 @@ input {
 }
 
 @media (max-width: 765px) {
+
+    .truck-locations {
+        padding: 50px 20px;
+    }
+
     .locations {
         flex-direction: column;
     }
@@ -262,5 +268,42 @@ input {
 
     .locations-desktop {
         display: none;
+    }
+
+    .before {
+        padding: 10px 20px;
+    }
+
+    .pop-up {
+        padding: 50px 20px;
+    }
+
+    .midnight {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .midnight-img {
+        width: 100%;
+
+        img {
+            width: 100%;
+        }
+    }
+
+    .midnight-text {
+        margin-top: 35px;
+
+        h1 {
+            width: 100%;
+        }
+    }
+
+    .book-event {
+        padding: 35px 20px;
+    }
+
+    .quote {
+        margin: 0 20px;
     }
 }
