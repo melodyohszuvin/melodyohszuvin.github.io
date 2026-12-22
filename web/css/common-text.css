@@ -65,8 +65,8 @@
     --fs-description-mobile: 14px;
 
     --fs-footer-bg-text-desktop: 18vw;
-    --fs-footer-bg-text-tablet: 18vw;
-    --fs-footer-bg-text-mobile: 132px;
+    /*--fs-footer-bg-text-tablet: 18vw;
+    --fs-footer-bg-text-mobile: 132px;*/
 
     --fs-footer-links-desktop: 16px;
     --fs-footer-links-tablet: 16px;
@@ -135,9 +135,9 @@
     --lh-description-tablet: 17px;
     --lh-description-mobile: 17px;
 
-    --lh-footer-bg-text-desktop: 280px;
+    /*--lh-footer-bg-text-desktop: 280px;
     --lh-footer-bg-text-tablet: 250px;
-    --lh-footer-bg-text-mobile: 150px;
+    --lh-footer-bg-text-mobile: 150px;*/
 
     --lh-footer-links-desktop: 26px;
     --lh-footer-links-tablet: 26px;
@@ -341,11 +341,10 @@ p {
         line-height: var(--lh-description-tablet);
     }
 
-    .footer-bg-text {
+    /*.footer-bg-text {
         font-size: var(--fs-footer-bg-text-tablet);
         line-height: var(--lh-footer-bg-text-tablet);
-    }
-
+    }*/
 
     .footer-links {
         font-size: var(--fs-footer-links-tablet);
@@ -434,10 +433,10 @@ p {
         line-height: var(--lh-description-mobile);
     }
 
-    .footer-bg-text {
+    /*.footer-bg-text {
         font-size: var(--fs-footer-bg-text-mobile);
         line-height: var(--lh-footer-bg-text-mobile);
-    }
+    }*/
 
     .footer-links {
         font-size: var(--fs-footer-links-mobile);
