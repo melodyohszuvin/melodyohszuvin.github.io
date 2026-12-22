@@ -6,32 +6,31 @@
 
 .menu-hero-content {
     flex: 1.3;
-    min-width: 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding: 20px 70px;
+}
 
-    .eyebrow {
-        margin-bottom: 10px;
-    }
+.menu-hero-content .eyebrow {
+    margin-bottom: 10px;
+}
 
-    .starts,
-    .eyebrow,
-    p {
-        color: var(--banner-title);
-    }
+.menu-hero-content .starts,
+.menu-hero-content .eyebrow,
+.menu-hero-content p {
+    color: var(--banner-title);
+}
 
-    p {
-        max-width: 490px;
-        margin-top: 40px;
-    }
+p {
+    max-width: 490px;
+    margin-top: 40px;
 }
 
 .menu-hero-img {
     flex: 1;
     min-width: 0;
-    max-width: 770px;
+    max-width: 720px;
 }
 
 /*Menu*/
