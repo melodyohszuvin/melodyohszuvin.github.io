@@ -135,7 +135,6 @@
     background: var(--bg-footer);
     padding: 120px 70px 20px;
     font-family: var(--font-body);
-    line-height: 26px;
 }
 
 .footer-link {
@@ -156,9 +155,14 @@
     color: var(--text-footer);
 }
 
+.footer-link p {
+    margin: 0;
+}
+
 .footer-link a {
     display: block;
     text-decoration: none;
+    line-height: 1.8;
 }
 
 .footer-bg-text {
