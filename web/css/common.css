@@ -130,6 +130,22 @@
     display: none;
 }
 
+input {
+    padding: 15px;
+    background-color: transparent;
+    color: var(--field-answer-text);
+    font-family: var(--font-body);
+    border: 1px solid var(--border-line-break);
+}
+
+.submit {
+    background-color: var(--defalt-btn);
+    padding: 10px 35px;
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 20px;
+}
+
 /*footer*/
 .footer {
     background: var(--bg-footer);
