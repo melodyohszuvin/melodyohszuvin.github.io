@@ -80,9 +80,7 @@ body {
     }
 }
 
-.locations-desktop {
-    display: block;
-}
+.locations-desktop {}
 
 .location-mobile {
     display: none;
@@ -146,6 +144,15 @@ body {
     }
 }
 
+.midnight-img {
+    display: flex;
+    justify-content: right;
+
+    img {
+        width: 100%;
+    }
+}
+
 .line-break {
     border-bottom: 2px solid var(--border-line-break);
     margin: 0px 110px;
@@ -169,11 +176,14 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height: 100%;
     margin: 0 70px;
 
     display: flex;
     justify-content: flex-end;
+}
+
+.quote-img {
+    display: none;
 }
 
 .quote-form {
@@ -230,8 +240,24 @@ input {
         padding: 10px 50px 100px;
     }
 
+    .before-list {
+        margin-top: 45px;
+    }
+
+    .before-question {
+        padding: 45px 20px;
+    }
+
     .pop-up {
         padding: 10px 50px 90px;
+
+        h1 {
+            margin-top: 10px;
+        }
+    }
+
+    .midnight {
+        margin-top: 55px;
     }
 
     .book-event {
@@ -244,6 +270,12 @@ input {
 
     .quote-form {
         width: 605px;
+    }
+}
+
+@media (max-width: 950px) {
+    .truck-locations {
+        padding: 40px 30px;
     }
 }
 
@@ -274,6 +306,10 @@ input {
         padding: 10px 20px;
     }
 
+    .before-question {
+        padding: 20px 30px;
+    }
+
     .pop-up {
         padding: 50px 20px;
     }
@@ -301,9 +337,31 @@ input {
 
     .book-event {
         padding: 35px 20px;
+
+        p {
+            width: 100%;
+        }
+    }
+
+    .quote-img {
+        display: block;
+
+        img {
+            width: 100%;
+            aspect-ratio: 6/3;
+            object-fit: cover;
+        }
     }
 
     .quote {
-        margin: 0 20px;
+        justify-content: center;
+        margin: 0px;
+
+        background-image: none;
+    }
+
+    .quote-form {
+        margin: 0;
+        width: 100%;
     }
 }
