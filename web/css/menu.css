@@ -1,15 +1,15 @@
 .hero-banner {
     display: flex;
     min-height: 720px;
-    background: var(--banner-title-promotion);
+    background-color: var(--banner-title-promotion);
 }
 
 .menu-hero-content {
-    flex: 1.3;
-    display: flex;
     flex-direction: column;
     justify-content: center;
     padding: 20px 70px;
+    width: 50%;
+    display: flex;
 }
 
 .menu-hero-content .eyebrow {
@@ -28,9 +28,8 @@ p {
 }
 
 .menu-hero-img {
-    flex: 1;
-    min-width: 0;
-    max-width: 720px;
+    width: 100%;
+    height: 100%;
 }
 
 /*Menu*/
