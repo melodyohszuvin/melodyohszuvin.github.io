@@ -1,6 +1,5 @@
 body {
     background: var(--bg-location-menu);
-    color: var(--text-base);
 }
 
 .truck-locations {
@@ -206,14 +205,6 @@ body {
     margin-bottom: 15px;
 }
 
-input {
-    padding: 15px;
-    background-color: transparent;
-    color: var(--field-answer-text);
-    font-family: var(--font-body);
-    border: 1px solid var(--border-line-break);
-}
-
 .field-row {
     display: flex;
     gap: 20px;
@@ -221,14 +212,6 @@ input {
     .field {
         flex: 1;
     }
-}
-
-.submit {
-    background-color: var(--defalt-btn);
-    padding: 10px 35px;
-    color: white;
-    font-family: var(--font-heading);
-    font-size: 20px;
 }
 
 @media (max-width: 1280px) {
