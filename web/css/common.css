@@ -1,7 +1,5 @@
 /*root variables*/
 :root {
-    --text-base: #2A201D;
-
     /*bg-color*/
     --bg-default: #EFEAE5;
     --bg-location-menu: #EEE2D6;
@@ -16,13 +14,7 @@
     --text-highlight: #ca2f06;
 
     /*text*/
-    /*heading-text*/
-    --text-primary: var(--text-base);
-    --text-heading: var(--text-base);
-    --text-eyebrow: var(--text-base);
-    --text-subtitle: var(--text-base);
-    --text-location: var(--text-base);
-
+    --text-main: #2A201D;
     --text-review-button: #ffffff;
     --text-paragraph: #928b85;
     --text-footer: #cdc3c1;
@@ -44,7 +36,7 @@
 
     /*nav*/
     --nav-light: #ffffff;
-    --nav-dark: var(--text-base);
+    --nav-dark: var(--text-main);
     --nav-hover: #f6b218;
 }
 
