@@ -1,3 +1,7 @@
+body {
+    background-color: var(--bg-default);
+}
+
 .hero-banner {
     padding: 70px;
     background-color: var(--bg-banner-primary);
