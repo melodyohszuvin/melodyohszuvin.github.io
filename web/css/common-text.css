@@ -1,6 +1,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
 
 :root {
+    /*text-color*/
+    /*banner-color*/
+    --banner-title: #ffffff;
+    --banner-title-promotion: #ca2f06;
+    --text-highlight: #ca2f06;
+
+    /*text*/
+    --text-main: #2A201D;
+    --text-review-button: #ffffff;
+    --text-paragraph: #928b85;
+    --text-footer: #cdc3c1;
+    --text-terms-condition: #f6b218;
+
+    --border: #928b85;
+    --field-placeholder-text: #928b85;
+    --field-answer-text: #2A201D;
+
     /*font-family*/
     --font-heading: "Lilita One", sans-serif;
     --font-body: "Rubik", sans-serif;
