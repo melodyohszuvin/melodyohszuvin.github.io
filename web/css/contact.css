@@ -57,3 +57,58 @@ body {
 .star {
     color: var(--star);
 }
+
+.contact-section {
+    padding: 0px 70px 20px 70px;
+    display: flex;
+}
+
+.contact-info .section-title {
+    margin-bottom: 30px;
+}
+
+.contact-info .eyebrow,
+.contact-info .section-title {
+    color: var(--text-main);
+}
+
+.contact-info p {
+    color: var(--text-paragraph);
+    max-width: 500px;
+    margin-bottom: 15px;
+}
+
+.contact-section {
+    justify-content: space-between;
+}
+
+.contact-list img {
+    width: 20px;
+    height: 20px;
+}
+
+.contact-list li {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 14px;
+    align-items: center;
+}
+
+.contact-list li p {
+    margin: 0;
+}
+
+.contact-list img {
+    width: 20px;
+    height: 20px;
+}
+
+.contact-list a {
+    color: var(--text-paragraph);
+    text-decoration: none;
+}
+
+.contact-list .contact-phone {
+    color: var(--text-main);
+    font-family: var(--font-heading);
+}
