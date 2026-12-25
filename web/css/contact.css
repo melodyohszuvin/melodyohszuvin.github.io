@@ -5,5 +5,16 @@ body {
 .hero-banner {
     padding: 70px;
     background-color: var(--bg-banner-primary);
+    min-height: 720px;
     color: var(--banner-title);
+}
+
+.hero-banner .banner-title {
+    max-width: 100px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.hero-banner p {
+    max-width: 450px;
 }
