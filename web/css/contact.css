@@ -206,3 +206,9 @@ body {
 .contact-section form .btn {
     border: none;
 }
+
+/*collab*/
+.collab {
+    background-image: url("../images/collab-bg.jpg");
+    min-height: 790px;
+}
