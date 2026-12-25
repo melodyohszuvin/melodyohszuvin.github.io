@@ -4,6 +4,15 @@ body {
 
 .truck-locations {
     padding: 130px;
+    display: flex;
+    flex-direction: column;
+
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.truck-title {
+    text-align: left;
 }
 
 .locations {
@@ -11,7 +20,6 @@ body {
     flex-direction: row;
     gap: 40px;
     margin-top: 50px;
-    align-items: flex-start;
 }
 
 .location-tabs {}
@@ -195,6 +203,20 @@ body {
     h1 {
         text-transform: uppercase;
         margin-bottom: 30px;
+    }
+
+    .data {
+        display: flex;
+        gap: 10px;
+
+        font-family: var(--font-body);
+        color: var(--text-paragraph);
+
+        margin-bottom: 20px;
+
+        input {
+            border-radius: 50%;
+        }
     }
 }
 

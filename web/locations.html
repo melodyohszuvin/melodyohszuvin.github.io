@@ -42,8 +42,10 @@
     </div>
 
     <div class="truck-locations">
-        <span class="eyebrow">Find Us On The City Street</span>
-        <h1 class="section-title">TODAY'S TRUCK STOP LOCATIONS</h1>
+        <div class="truck-title">
+            <span class="eyebrow">Find Us On The City Street</span>
+            <h1 class="section-title">TODAY'S TRUCK STOP LOCATIONS</h1>
+        </div>
         <div class="locations locations-desktop">
             <div class="location-tabs">
                 <div class="tabs tabs-active">
@@ -240,8 +242,11 @@
                     <input type="text" id="location" location="location">
                 </div>
 
-                <label><input name="bike" type="checkbox">I agree that my submitted data is being collected and
-                    stored.</label><br>
+                <div class="data">
+                    <div><input name="agree" type="checkbox"></div>
+                    <div><label>I agree that my submitted data is being collected and
+                            stored.</label></div>
+                </div>
 
                 <input class="submit" type="submit" value="Submit">
             </form>
