@@ -111,6 +111,28 @@
         </form>
 
     </div>
+
+    <script>
+        document.querySelectorAll('.contact-section [required]').forEach(function (field) {
+            // 在标题旁边放一个写错误的位置
+            const error = document.createElement('small');
+            error.style.color = 'var(--text-highlight)';
+            field.labels[0].append(error);
+
+            function check() {
+                const ok = field.validity.valid;   // 浏览器判断对不对
+                error.textContent = ok ? '' : ' This field is required';
+                field.style.outline = ok ? '' : '1px solid var(--text-highlight)';
+            }
+
+            field.addEventListener('blur', check);
+            field.addEventListener('input', check);
+            field.addEventListener('invalid', function (event) {   // 按 SEND 时
+                event.preventDefault();               // 不要浏览器的气泡
+                check();
+            });
+        });
+    </script>
 </body>
 
 </html>
