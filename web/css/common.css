@@ -1,7 +1,5 @@
 /*root variables*/
 :root {
-    --text-base: #2A201D;
-
     /*bg-color*/
     --bg-default: #EFEAE5;
     --bg-location-menu: #EEE2D6;
@@ -9,28 +7,6 @@
     --bg-promotion: #f6b218;
     --bg-footer: #250c05;
     --bg-card: #ffffff;
-
-    /*banner-color*/
-    --banner-title: #ffffff;
-    --banner-title-promotion: #ca2f06;
-    --text-highlight: #ca2f06;
-
-    /*text*/
-    /*heading-text*/
-    --text-primary: var(--text-base);
-    --text-heading: var(--text-base);
-    --text-eyebrow: var(--text-base);
-    --text-subtitle: var(--text-base);
-    --text-location: var(--text-base);
-
-    --text-review-button: #ffffff;
-    --text-paragraph: #928b85;
-    --text-footer: #cdc3c1;
-    --text-terms-condition: #f6b218;
-
-    --border: #928b85;
-    --field-placeholder-text: #928b85;
-    --field-answer-text: #2A201D;
 
     /*btn*/
     --text-btn: #ffffff;
@@ -41,10 +17,11 @@
 
     --border-line-break: #dfd4c9;
     --icon-box: #efeae5;
+    --star: #CB2E07;
 
     /*nav*/
     --nav-light: #ffffff;
-    --nav-dark: var(--text-base);
+    --nav-dark: var(--text-main);
     --nav-hover: #f6b218;
 }
 
@@ -203,6 +180,7 @@ input {
     font-size: 16px;
     padding: 18px 40px;
     text-transform: uppercase;
+    cursor: pointer;
 }
 
 .btn-nav {

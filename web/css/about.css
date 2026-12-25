@@ -1,6 +1,6 @@
 body {
     background: var(--bg-default);
-    color: var(--text-base);
+    color: var(--text-main);
 }
 
 .menu-nav {
@@ -119,7 +119,7 @@ p {
     top: 0;
     bottom: 0;
     left: 50%;
-    border-left: 1px solid var(--text-base);
+    border-left: 1px solid var(--text-main);
 }
 
 .timeline-item {

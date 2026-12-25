@@ -1,15 +1,15 @@
 .hero-banner {
     display: flex;
     min-height: 720px;
-    background: var(--banner-title-promotion);
+    background-color: var(--banner-title-promotion);
 }
 
 .menu-hero-content {
-    flex: 1.3;
-    display: flex;
     flex-direction: column;
     justify-content: center;
     padding: 20px 70px;
+    width: 50%;
+    display: flex;
 }
 
 .menu-hero-content .eyebrow {
@@ -24,13 +24,11 @@
 
 p {
     max-width: 490px;
-    margin-top: 40px;
 }
 
 .menu-hero-img {
-    flex: 1;
-    min-width: 0;
-    max-width: 720px;
+    width: 100%;
+    height: 100%;
 }
 
 /*Menu*/
@@ -41,7 +39,7 @@ p {
 
 .menu-page .section-title {
     text-align: center;
-    color: var(--text-primary);
+    color: var(--text-main);
     margin-top: 0;
     margin-bottom: 40px;
 }
@@ -76,9 +74,9 @@ p {
 
 .menu-top-list .title,
 .truck-favorite .title {
-    color: var(--text-primary);
+    color: var(--text-main);
     padding-bottom: 12px;
-    border-bottom: 4px double var(--text-primary);
+    border-bottom: 4px double var(--text-main);
     margin-bottom: 30px;
 }
 
@@ -89,7 +87,7 @@ p {
 .menu-food .menu-item-title {
     display: flex;
     justify-content: space-between;
-    color: var(--text-primary);
+    color: var(--text-main);
 }
 
 .menu-food p {
@@ -123,7 +121,7 @@ p {
 }
 
 .truck-card-info .menu-item-title {
-    color: var(--text-primary);
+    color: var(---text-main);
 }
 
 .truck-card-info p {
@@ -153,8 +151,8 @@ p {
 .menu-category .title,
 .category-drink .title {
     text-align: center;
-    color: var(--text-primary);
-    border-bottom: 4px double var(--text-primary);
+    color: var(--text-main);
+    border-bottom: 4px double var(--text-main);
     padding-bottom: 12px;
     margin-bottom: 30px;
 }
@@ -188,7 +186,7 @@ p {
 }
 
 .category-card-info .menu-item-title {
-    color: var(--text-primary);
+    color: var(--text-main);
 }
 
 .category-card-info p {

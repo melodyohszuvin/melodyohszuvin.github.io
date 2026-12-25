@@ -73,7 +73,7 @@
 /*street-cuisine*/
 .street-cuisine {
     background: var(--bg-default);
-    color: var(--text-primary);
+    color: var(--text-main);
     text-transform: uppercase;
     padding: 80px 70px 100px 70px;
     text-align: center;
@@ -137,7 +137,7 @@
 .enjoy-food .enjoy-food-content .eyebrow,
 .enjoy-food .enjoy-food-content .section-title {
     text-transform: uppercase;
-    color: var(--text-primary);
+    color: var(--text-main);
 }
 
 .enjoy-food-content .section-title {
@@ -182,7 +182,7 @@
     position: relative;
 
     .section-title {
-        color: var(--text-primary);
+        color: var(--text-main);
         max-width: 1090px;
         text-wrap: balance;
     }
@@ -213,13 +213,13 @@
     flex: 1;
 
     .title {
-        color: var(--text-primary);
+        color: var(--text-main);
     }
 }
 
 .menu .title {
     padding-bottom: 25px;
-    border-bottom: 4px double var(--text-primary);
+    border-bottom: 4px double var(--text-main);
     margin-bottom: 30px;
 }
 
@@ -244,7 +244,7 @@
 .menu-section .menu .sides-menu .menu-item-info .menu-item-title {
     display: flex;
     justify-content: space-between;
-    color: var(--text-primary);
+    color: var(--text-main);
 }
 
 .menu-item-info p {

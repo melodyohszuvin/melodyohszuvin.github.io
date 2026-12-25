@@ -1,0 +1,214 @@
+body {
+    background-color: var(--bg-default);
+}
+
+.hero-banner {
+    padding: 150px;
+    background-color: var(--bg-banner-primary);
+    min-height: 720px;
+    color: var(--banner-title);
+}
+
+.hero-banner .banner-title {
+    max-width: 100px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.hero-banner p {
+    max-width: 450px;
+}
+
+.hours-card {
+    max-width: 960px;
+    margin: 0 auto;
+    transform: translateY(-30%);
+    padding: 20px 40px;
+    background: var(--bg-card);
+    border-radius: 25px;
+}
+
+.hours-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 36px;
+    border-bottom: 1px solid var(--border-line-break);
+}
+
+.hours-row:last-child {
+    border-bottom: none;
+}
+
+.hours-card .promo-title {
+    color: var(--text-main);
+}
+
+.hours-card .title {
+    color: var(--text-highlight);
+    min-width: 210px;
+}
+
+.hours-row:last-child .title {
+    color: var(--text-hours);
+}
+
+/*question*/
+.star {
+    color: var(--star);
+}
+
+.contact-section {
+    padding: 0px 150px 90px 150px;
+    display: flex;
+}
+
+.contact-info .section-title {
+    margin-bottom: 30px;
+}
+
+.contact-info .eyebrow,
+.contact-info .section-title {
+    color: var(--text-main);
+}
+
+.contact-info p {
+    color: var(--text-paragraph);
+    max-width: 500px;
+    margin-bottom: 15px;
+}
+
+.contact-section {
+    justify-content: space-between;
+}
+
+.contact-list img {
+    width: 20px;
+    height: 20px;
+}
+
+.contact-list li {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 14px;
+    align-items: center;
+}
+
+.contact-list li p {
+    margin: 0;
+}
+
+.contact-list img {
+    width: 20px;
+    height: 20px;
+}
+
+.contact-list a {
+    color: var(--text-paragraph);
+    text-decoration: none;
+}
+
+.contact-list .contact-phone {
+    color: var(--text-main);
+    font-family: var(--font-heading);
+}
+
+/*form*/
+.contact-section>.contact-info,
+.contact-section>form {
+    flex: 1;
+}
+
+.contact-section form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-section label[for="name"] {
+    order: -4;
+}
+
+.contact-section label[for="email"] {
+    order: -3;
+}
+
+.contact-section #name {
+    order: -2;
+}
+
+.contact-section #email {
+    order: -1;
+}
+
+.contact-section form>* {
+    flex: 0 0 100%;
+}
+
+.contact-section label[for="name"],
+.contact-section label[for="email"],
+.contact-section #name,
+.contact-section #email {
+    flex-basis: calc(50% - 5px);
+}
+
+.contact-section #agree,
+.contact-section label[for="agree"] {
+    flex: 0 0 auto;
+    font-size: 14px
+}
+
+.contact-section label[for="phone"],
+.contact-section form p {
+    margin-top: 20px;
+}
+
+.contact-section form input,
+.contact-section form textarea {
+    padding: 13px 14px;
+    font-family: var(--font-body);
+    background: transparent;
+    border: 1px solid var(--border-line-break);
+}
+
+.contact-section form textarea {
+    resize: none;
+}
+
+.contact-section form input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.contact-section label[for="agree"] {
+    font-family: var(--font-body);
+    color: var(--text-paragraph);
+}
+
+.contact-section label[for="agree"] a {
+    color: var(--text-terms-condition);
+    text-decoration: none;
+}
+
+.contact-section #agree {
+    mix-blend-mode: multiply;
+    opacity: 0.3;
+}
+
+.contact-section #agree:checked {
+    opacity: 1;
+}
+
+.contact-section form .btn {
+    border: none;
+}
+
+/*collab*/
+.collab {
+    background-image: url("../images/collab-bg.jpg");
+    min-height: 790px;
+}

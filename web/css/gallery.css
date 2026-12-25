@@ -27,7 +27,7 @@ body {
 }
 
 .news-container {
-    color: var(--text-subtitle);
+    color: var(--text-main);
 }
 
 .news-left {
@@ -78,7 +78,7 @@ body {
 }
 
 .feature-card .sub-title {
-    color: var(--text-subtitle);
+    color: var(--text-main);
     text-transform: uppercase;
 }
 
@@ -93,7 +93,7 @@ body {
 
 .guest-story {
     padding: 20px 70px 100px 70px;
-    color: var(--text-primary);
+    color: var(--text-main);
 }
 
 .guest-story .section-title {
@@ -128,7 +128,7 @@ body {
 /*number*/
 .number {
     padding: 20px 70px;
-    color: var(--text-primary);
+    color: var(--text-main);
 }
 
 .number .number-top .description,
