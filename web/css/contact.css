@@ -112,3 +112,80 @@ body {
     color: var(--text-main);
     font-family: var(--font-heading);
 }
+
+/*form*/
+.contact-section>.contact-info,
+.contact-section>form {
+    flex: 1;
+}
+
+.contact-section form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 30px;
+}
+
+.contact-section label[for="name"] {
+    order: -4;
+}
+
+.contact-section label[for="email"] {
+    order: -3;
+}
+
+.contact-section #name {
+    order: -2;
+}
+
+.contact-section #email {
+    order: -1;
+}
+
+.contact-section form>* {
+    flex: 0 0 100%;
+}
+
+.contact-section label[for="name"],
+.contact-section label[for="email"],
+.contact-section #name,
+.contact-section #email {
+    flex-basis: calc(50% - 15px);
+}
+
+.contact-section #agree,
+.contact-section label[for="agree"] {
+    flex: 0 0 auto;
+}
+
+.contact-section label[for="phone"],
+.contact-section form p {
+    margin-top: 20px;
+}
+
+.contact-section form input,
+.contact-section form textarea {
+    padding: 13px 14px;
+    font-family: var(--font-body);
+    background: transparent;
+    border: 1px solid var(--border-line-break);
+}
+
+.contact-section form input[type="checkbox"] {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.contact-section label[for="agree"] {
+    font-family: var(--font-body);
+    color: var(--text-paragraph);
+}
+
+.contact-section label[for="agree"] a {
+    color: var(--text-terms-condition);
+    text-decoration: none;
+}
+
+.contact-section form .btn {
+    border: none;
+}
