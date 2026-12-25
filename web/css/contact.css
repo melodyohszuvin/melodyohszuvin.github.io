@@ -3,7 +3,7 @@ body {
 }
 
 .hero-banner {
-    padding: 70px;
+    padding: 150px;
     background-color: var(--bg-banner-primary);
     min-height: 720px;
     color: var(--banner-title);
@@ -59,7 +59,7 @@ body {
 }
 
 .contact-section {
-    padding: 0px 70px 20px 70px;
+    padding: 0px 150px 20px 150px;
     display: flex;
 }
 
@@ -122,7 +122,9 @@ body {
 .contact-section form {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px 30px;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
 }
 
 .contact-section label[for="name"] {
@@ -149,12 +151,13 @@ body {
 .contact-section label[for="email"],
 .contact-section #name,
 .contact-section #email {
-    flex-basis: calc(50% - 15px);
+    flex-basis: calc(50% - 5px);
 }
 
 .contact-section #agree,
 .contact-section label[for="agree"] {
     flex: 0 0 auto;
+    font-size: 14px
 }
 
 .contact-section label[for="phone"],
@@ -170,9 +173,14 @@ body {
     border: 1px solid var(--border-line-break);
 }
 
+.contact-section form textarea {
+    resize: none;
+}
+
 .contact-section form input[type="checkbox"] {
-    width: 25px;
-    height: 25px;
+    width: 20px;
+    height: 20px;
+    margin: 10px;
     cursor: pointer;
 }
 
