@@ -127,6 +127,11 @@ body {
     align-items: center;
 }
 
+.contact-section input::placeholder,
+.contact-section textarea::placeholder {
+    color: var(--border-color);
+}
+
 .contact-section label[for="name"] {
     order: -4;
 }
@@ -223,16 +228,31 @@ body {
 .collab .contact-info {
     background: var(--bg-default);
     border-radius: 25px;
-    padding: 70px;
     display: flex;
     gap: 60px;
+    max-width: 1246px;
+    padding: 70px;
 }
 
 /*form*/
+.collab {
+    padding: 70px;
+}
+
+/* 还没填时的提示字 */
+.collab-form input::placeholder,
+.collab-form textarea::placeholder {
+    color: var(--border-color);
+}
+
+.collab .review-name {
+    color: var(--text-main);
+}
+
 .collab-form {
     display: flex;
     flex-wrap: wrap;
-    gap: 32px 28px;
+    gap: 30px 30px;
 }
 
 .collab-form .field,
@@ -252,8 +272,7 @@ body {
     padding: 0 17px;
     background: transparent;
     border: 1px solid var(--border-line-break);
-    font: var(--text-main);
-    font-size: 14px;
+    font-family: var(--font-body);
 }
 
 .collab-form textarea {
@@ -261,10 +280,15 @@ body {
     padding-top: 12px;
 }
 
+#collab-subject {
+    margin-bottom: 10px;
+}
+
 .collab-form .agree {
     display: flex;
     justify-content: center;
     gap: 10px;
+    margin-top: -10px;
     color: var(--text-paragraph);
     font-family: var(--font-body);
 }
@@ -277,6 +301,20 @@ body {
 .agree a {
     color: var(--text-terms-condition);
     text-decoration: none;
+}
+
+.collab-form .review-name {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.collab #collab-agree {
+    mix-blend-mode: multiply;
+    opacity: 0.3;
+}
+
+.collab #collab-agree:checked {
+    opacity: 1;
 }
 
 .collab-form button {
