@@ -53,7 +53,7 @@ body {
     color: var(--text-hours);
 }
 
-/*question*/
+/*contact-section*/
 .star {
     color: var(--star);
 }
@@ -252,7 +252,7 @@ body {
 .collab-form {
     display: flex;
     flex-wrap: wrap;
-    gap: 30px 30px;
+    gap: 30px 10px;
 }
 
 .collab-form .field,
@@ -263,6 +263,12 @@ body {
 
 .collab-form .field.half {
     width: 48%;
+    flex: 1;
+}
+
+.collab-form .collab-form-right {
+    flex: 1;
+    min-width: 0;
 }
 
 .collab-form input:not([type="checkbox"]),
@@ -317,12 +323,18 @@ body {
     opacity: 1;
 }
 
+.collab-form textarea {
+    resize: none;
+}
+
 .collab-form button {
     margin-top: -12px;
     border: none;
 }
 
 @media (max-width: 1280px) {
+
+    /*hero-banner*/
     .hero-banner {
         min-height: 480px;
         box-sizing: border-box;
@@ -347,6 +359,7 @@ body {
         text-align: center;
     }
 
+    /*contact-section*/
     .contact-section {
         padding: 50px 100px 90px 100px;
         display: flex;
@@ -354,5 +367,20 @@ body {
 
     .contact-info p {
         max-width: 450px;
+    }
+
+    /*collab*/
+    .truck-info,
+    .collab-form {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .collab-form .agree {
+        align-items: center;
+    }
+
+    .collab-form .agree label {
+        font-size: 13px;
     }
 }
