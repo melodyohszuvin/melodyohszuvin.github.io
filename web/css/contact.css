@@ -61,6 +61,7 @@ body {
 .contact-section {
     padding: 0px 150px 90px 150px;
     display: flex;
+    justify-content: space-between;
 }
 
 .contact-info .section-title {
@@ -76,10 +77,6 @@ body {
     color: var(--text-paragraph);
     max-width: 500px;
     margin-bottom: 15px;
-}
-
-.contact-section {
-    justify-content: space-between;
 }
 
 .contact-list img {
@@ -382,5 +379,43 @@ body {
 
     .collab-form .agree label {
         font-size: 13px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-banner {
+        min-height: 440px;
+        padding: 60px;
+    }
+
+    .contact-section {
+        flex-direction: column;
+        padding: 30px 40px 50px 40px;
+        gap: 40px;
+    }
+
+    .contact-info p {
+        max-width: 410px;
+    }
+
+    .contact-section>.contact-info,
+    .contact-section>form {
+        flex: none;
+    }
+
+    .contact-section label[for="name"],
+    .contact-section label[for="email"],
+    .contact-section #name,
+    .contact-section #email {
+        order: 0;
+        flex: 100%;
+    }
+
+    .contact-section label[for="email"] {
+        margin-top: 20px;
+    }
+
+    .contact-section form input[type="checkbox"] {
+        margin: 5px;
     }
 }
