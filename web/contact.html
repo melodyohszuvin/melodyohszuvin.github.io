@@ -114,27 +114,61 @@
 
     <div class="collab">
         <div class="contact-info">
-            <div class="contact-info">
+
+            <div class="truck-info">
                 <div class="eyebrow">PARTNER WITH US</div>
                 <h2 class="section-title">FOR<br> COLLABORATION</h2>
                 <p>Let's create something exciting together! We're open to event partnerships, catering, pop-ups and
                     special projects. Bring your ideas to the table, and let's make something unforgettable.</p>
+
+                <ul class="contact-list">
+                    <li>
+                        <img src="images/locationn.png" alt="Address">
+                        <p>1201 Barton Springs Rd, Austin, TX 78704</p>
+                    </li>
+                    <li>
+                        <img src="images/sphone.png" alt="Phone">
+                        <a href="tel:+18408412569" class="contact-phone">+1 840 841 25 69</a>
+                    </li>
+                    <li>
+                        <img src="images/email.png" alt="Email">
+                        <p><a href="mailto:info@elementra.com">info@elementra.com</a></p>
+                    </li>
+                </ul>
+
             </div>
 
-            <ul class="contact-list">
-                <li>
-                    <img src="images/locationn.png" alt="Address">
-                    <p>1201 Barton Springs Rd, Austin, TX 78704</p>
-                </li>
-                <li>
-                    <img src="images/sphone.png" alt="Phone">
-                    <a href="tel:+18408412569" class="contact-phone">+1 840 841 25 69</a>
-                </li>
-                <li>
-                    <img src="images/email.png" alt="Email">
-                    <p><a href="mailto:info@elementra.com">info@elementra.com</a></p>
-                </li>
-            </ul>
+            <form class="collab-form">
+                <div class="collab-form-right">
+                    <label for="collab-name" class="review-name">NAME<span class="star">*</span></label>
+                    <input type="text" id="collab-name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="collab-form-right">
+                    <label for="collab-email" class="review-name">EMAIL<span class="star">*</span></label>
+                    <input type="email" id="collab-email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="field">
+                    <label for="collab-phone" class="review-name">PHONE</label>
+                    <input type="tel" id="collab-phone" name="phone" placeholder="Enter your number">
+                </div>
+
+                <div class="field">
+                    <label for="collab-message" class="review-name">MESSAGE<span class="star">*</span></label>
+                    <textarea id="collab-message" name="message" rows="5" placeholder="Enter your message"
+                        required></textarea>
+                </div>
+
+                <div class="agree">
+                    <input type="checkbox" id="collab-agree" name="agree" required>
+                    <label for="collab-agree">I agree that my submitted data is being <a href="#">collected and
+                            stored</a>.</label>
+                </div>
+
+                <button type="submit" class="btn">SEND MESSAGE</button>
+            </form>
+
         </div>
     </div>
 
@@ -164,28 +198,6 @@
 
         <div class="footer-bg-text">ELEMENTRA</div>
     </div>
-
-    <script>
-        document.querySelectorAll('.contact-section [required]').forEach(function (field) {
-            // 在标题旁边放一个写错误的位置
-            const error = document.createElement('small');
-            error.style.color = 'var(--text-highlight)';
-            field.labels[0].append(error);
-
-            function check() {
-                const ok = field.validity.valid;   // 浏览器判断对不对
-                error.textContent = ok ? '' : ' This field is required';
-                field.style.outline = ok ? '' : '1px solid var(--text-highlight)';
-            }
-
-            field.addEventListener('blur', check);
-            field.addEventListener('input', check);
-            field.addEventListener('invalid', function (event) {   // 按 SEND 时
-                event.preventDefault();               // 不要浏览器的气泡
-                check();
-            });
-        });
-    </script>
 </body>
 
 </html>

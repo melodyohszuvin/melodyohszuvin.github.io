@@ -211,4 +211,19 @@ body {
 .collab {
     background-image: url("../images/collab-bg.jpg");
     min-height: 790px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.collab .contact-info .truck-info p {
+    max-width: 400px;
+}
+
+.collab .contact-info {
+    background: var(--bg-default);
+    border-radius: 25px;
+    padding: 70px;
+    display: flex;
+    gap: 60px;
 }
