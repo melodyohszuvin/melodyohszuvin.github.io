@@ -26,11 +26,10 @@
     /*font-size*/
     --fs-navigation-desktop: 16px;
     --fs-navigation-tablet: 23px;
-    --fs-navigation-mobile: 23px;
 
-    --fs-banner-title-desktop: 160px;
-    --fs-banner-title-tablet: 136px;
-    --fs-banner-title-mobile: 100px;
+    --fs-banner-title-desktop: 10vw;
+    --fs-banner-title-tablet: 11vw;
+    --fs-banner-title-mobile: 13vw;
 
     --fs-banner-subtitle-desktop: 57px;
     --fs-banner-subtitle-tablet: 38px;
@@ -38,7 +37,7 @@
 
     --fs-banner-desc-desktop: 35px;
     --fs-banner-desc-tablet: 31px;
-    --fs-banner-desc-mobile: 26px;
+    --fs-banner-desc-mobile: 4vw;
 
     --fs-eyebrow-heading: 14px;
 
@@ -97,7 +96,6 @@
     /*line-height*/
     --lh-navigation-desktop: 24px;
     --lh-navigation-tablet: 27px;
-    --lh-navigation-mobile: 27px;
 
     --lh-banner-title-desktop: 136px;
     --lh-banner-title-tablet: 123px;
@@ -109,7 +107,7 @@
 
     --lh-banner-desc-desktop: 39px;
     --lh-banner-desc-tablet: 35px;
-    --lh-banner-desc-mobile: 35px;
+    --lh-banner-desc-mobile: auto;
 
     --lh-eyebrow-heading: 14px;
 
@@ -376,10 +374,6 @@ p {
 }
 
 @media (max-width: 765px) {
-    .nav-link {
-        font-size: var(--fs-navigation-mobile);
-        line-height: var(--lh-navigation-mobile);
-    }
 
     .banner-title {
         font-size: var(--fs-banner-title-mobile);

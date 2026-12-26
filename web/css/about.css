@@ -34,7 +34,7 @@ p {
     text-transform: uppercase;
     position: relative;
     top: 60px;
-    left: 3%;
+    padding-left: 3%;
 }
 
 .banner-desc {
@@ -67,7 +67,7 @@ p {
     margin-left: 100px;
 
     img {
-        width: 180px;
+        width: 100%;
         height: auto;
     }
 }
@@ -97,7 +97,7 @@ p {
 }
 
 .line-break {
-    border-bottom: 1px solid var(--border-line-break);
+    border-bottom: 2px solid var(--border-line-break);
     margin: 0px 110px;
 }
 
@@ -172,6 +172,7 @@ p {
     justify-content: space-between;
     background-color: var(--bg-location-menu);
     padding: 57px 48px;
+    gap: 25px;
 }
 
 .faq-icon {
@@ -208,10 +209,6 @@ p {
         width: 100%;
         margin-left: 0;
         justify-content: space-between;
-
-        img {
-            width: 15%;
-        }
     }
 
     .commitment {
@@ -261,7 +258,7 @@ p {
     .hero-content {
         flex-direction: column;
         align-items: stretch;
-        padding-top: 80px;
+        padding-top: 5%;
         padding-left: 30px;
         padding-right: 30px;
     }
@@ -269,11 +266,12 @@ p {
     .banner-title {
         position: static;
         text-align: center;
-        margin-bottom: 30px;
+        top: 0;
+        padding-left: 0;
     }
 
     .banner-img {
-        margin: 30px;
+        margin: 20px;
 
         img {
             width: 100%;
@@ -286,7 +284,7 @@ p {
     .banner-desc {
         position: static;
         width: auto;
-        margin: 40px 35px 100px;
+        padding: 3% 6% 10%;
     }
 
     .trusted {
@@ -353,7 +351,7 @@ p {
     }
 
     .faq {
-        padding: 90px 50px 70px;
+        padding: 70px 30px;
     }
 
     .faq-list {
@@ -361,6 +359,11 @@ p {
     }
 
     .faq-question {
-        padding: 30px 40px;
+        padding: 30px 25px;
+    }
+
+    .faq-icon {
+        width: 35px;
+        height: 35px;
     }
 }
