@@ -346,4 +346,13 @@ body {
     .hours-card .title {
         text-align: center;
     }
+
+    .contact-section {
+        padding: 50px 100px 90px 100px;
+        display: flex;
+    }
+
+    .contact-info p {
+        max-width: 450px;
+    }
 }
