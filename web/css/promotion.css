@@ -231,6 +231,17 @@ body {
     .bring {
         padding: 50px;
     }
+
+    .day {
+        p {
+            width: 60%;
+        }
+    }
+
+    .group {
+        padding: 60px 40px;
+        padding-bottom: 80px;
+    }
 }
 
 @media (max-width:765px) {
@@ -240,7 +251,7 @@ body {
 
     .day {
         aspect-ratio: 6/4;
-        padding: auto 30px;
+        padding: 30px;
 
         p {
             width: 90%;
@@ -288,9 +299,21 @@ body {
         flex-direction: column;
 
         aspect-ratio: 7/6;
+
+        gap: 50px;
     }
 
     .bring-text {
         width: 100%;
+
+        p {
+            margin-top: 10px;
+        }
+    }
+}
+
+@media (max-width: 500px) {
+    .hero {
+        padding: 40px 20px;
     }
 }
