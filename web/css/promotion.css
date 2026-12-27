@@ -106,4 +106,19 @@ body {
 .right {
     flex-direction: row-reverse;
     text-align: right;
+
+    .deals-img {
+        flex: 1.5;
+    }
 }
+
+.line-break {
+    border-bottom: 2px solid var(--border-line-break);
+    margin: 0px 110px;
+}
+
+.group {
+    padding: 80px 70px;
+}
+
+.bundles {}
