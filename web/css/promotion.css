@@ -272,4 +272,25 @@ body {
     .right {
         text-align: left;
     }
+
+    .bundles {
+        flex-direction: column;
+
+        gap: 30px;
+    }
+
+    .group {
+        padding: 50px 20px;
+    }
+
+    .bring {
+        display: flex;
+        flex-direction: column;
+
+        aspect-ratio: 7/6;
+    }
+
+    .bring-text {
+        width: 100%;
+    }
 }
