@@ -174,3 +174,30 @@ body {
         text-align: left;
     }
 }
+
+.bring {
+    background-image: url(../images/bring-a-friend.png);
+    text-align: left;
+    background-size: cover;
+    background-position: center;
+    aspect-ratio: 6/3;
+
+    align-items: center;
+    display: flex;
+    padding: 70px;
+
+    justify-content: space-between;
+}
+
+.bring-text {
+    width: 50%;
+    color: var(--text-review-button);
+
+    p {
+        color: var(--text-review-button);
+    }
+}
+
+.bring-btn {
+    align-self: flex-end;
+}
