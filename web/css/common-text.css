@@ -93,6 +93,9 @@
     --fs-reviewer-name-tablet: 18px;
     --fs-reviewer-name-mobile: 17px;
 
+    --fs-bundle-title-desktop: 28px;
+    --fs-bundle-title-tablet: 22px;
+
     /*line-height*/
     --lh-navigation-desktop: 24px;
     --lh-navigation-tablet: 27px;
@@ -162,6 +165,9 @@
     --lh-reviewer-name-desktop: 20px;
     --lh-reviewer-name-tablet: 20px;
     --lh-reviewer-name-mobile: 21px;
+
+    --lh-bundle-title-desktop: 32px;
+    --lh-bundle-title-tablet: 25px;
 }
 
 h1,
@@ -283,6 +289,12 @@ p {
     line-height: var(--lh-reviewer-name-desktop);
 }
 
+.bundle-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-bundle-title-desktop);
+    line-height: var(--lh-bundle-title-desktop);
+}
+
 @media (max-width: 1280px) {
     .nav-link {
         font-size: var(--fs-navigation-tablet);
@@ -372,6 +384,11 @@ p {
     .review-name {
         font-size: var(--fs-reviewer-name-tablet);
         line-height: var(--lh-reviewer-name-tablet);
+    }
+
+    .bundle-title {
+        font-size: var(--fs-bundle-title-tablet);
+        line-height: var(--lh-bundle-title-tablet);
     }
 }
 

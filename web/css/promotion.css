@@ -130,19 +130,47 @@ body {
 
 .y-bundle {
     background-color: var(--bg-promotion);
+
+    h1 {
+        width: 90%;
+    }
 }
 
 .w-bundle {
     background-color: var(--bg-card);
+
+    h1 {
+        width: 90%;
+    }
 }
 
 .r-bundle {
     background-color: var(--bg-banner-primary);
     color: var(--banner-title);
+
+    h1 {
+        width: 75%;
+    }
 }
 
 .bundle {
+    align-items: center;
     text-align: center;
     flex: 1;
-    padding: 40px 30px;
+    padding: 50px;
+
+    h1 {
+        margin: 10px auto 30px;
+    }
+
+    li {
+        margin-bottom: 10px;
+        text-align: left;
+    }
+
+    h3 {
+        margin-top: 30px;
+        opacity: 0.5;
+        text-align: left;
+    }
 }
