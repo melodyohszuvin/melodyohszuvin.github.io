@@ -376,6 +376,10 @@ body {
     }
 
     .field-row {
-        gap: 10px;
+        flex-direction: column;
+    }
+
+    .submit {
+        margin-bottom: 15px;
     }
 }
