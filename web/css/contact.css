@@ -451,4 +451,49 @@ body {
     .contact-section form input[type="checkbox"] {
         margin: 5px;
     }
+
+    /*collab*/
+    .collab {
+        display: block;
+        padding: 0;
+        min-height: 0;
+        background: none;
+    }
+
+    .collab .contact-info {
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+        border-radius: 0;
+    }
+
+    .truck-info,
+    .collab-form {
+        flex: none;
+    }
+
+    .truck-info {
+        padding: 60px 40px;
+        background: url("../images/collab-bg-m.png");
+    }
+
+    .collab .truck-info * {
+        color: var(--banner-title);
+    }
+
+    .collab .truck-info img {
+        filter: brightness(0) invert(1);
+    }
+
+    .collab .contact-info .truck-info p {
+        max-width: 650px;
+    }
+
+    .collab-form {
+        padding: 30px 40px 40px;
+    }
+
+    .collab-form .collab-form-right {
+        flex: 100%;
+    }
 }
