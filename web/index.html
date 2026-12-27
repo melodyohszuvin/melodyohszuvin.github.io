@@ -67,7 +67,7 @@
 
     <div class="display-title"></div>
 
-    <div class="street-cuisine">
+    <div class="street-cuisine" id="cuisine">
         <div class="eyebrow">Savor the best in street cuisine</div>
         <div class="section-title">Taste The Best Food On The Move</div>
 
@@ -96,7 +96,7 @@
         <img class="gathering" src="images/gathering.jpg" alt="gathering">
         <img class="gathering-mobile" src="images/gathering-mobile.png" alt="gathering">
 
-        <div class="enjoy-food-content">
+        <div class="enjoy-food-content" id="enjoy">
             <div class="eyebrow">Savor the elementra story</div>
             <div class="section-title">Experience food joy with us</div>
             <p>Elementra crafts bold fast food, blending flavors with service. Our passion is making each meal a vibrant
@@ -105,7 +105,7 @@
         </div>
     </div>
 
-    <div class="order-menu">
+    <div class="order-menu" id="menu">
         <img class="mascot-img" src="images/deco-mascot.png" alt="potato-redicon">
         <div class="section-title">EXPLORE OUR PRICING <span class="highlight">MENU, FILLED WITH TASTY BITES, LOCAL
                 FAVORITES,</span>
@@ -193,7 +193,7 @@
     </div>
 
     <div class="review">
-        <div class="review-header">
+        <div class="review-header" id="ppl-review">
             <img class="review-icon" src="images/food-truck.png" alt="food truck">
             <div class="section-title">FROM FIRST BITE TO LAST STOP -
                 HEAR WHY EVERYONE'S RAVING ABOUT OUR FOOD TRUCK </div>
@@ -279,12 +279,13 @@
     <script src="js/common.js"></script>
 
     <script>
+        //hero-banner
         gsap.from("#hero", {
             scrollTrigger: {
                 trigger: ".hero-banner",
                 start: "top center",
             },
-            y: 10,
+            y: 15,
             opacity: 0,
             duration: 2.5,
             ease: "power2.out"
@@ -297,8 +298,56 @@
             ease: "none"
         });
 
-        gsap.registerPlugin(SplitText, ScrollTrigger);
+        //street-cuisine
+        gsap.from("#cuisine", {
+            scrollTrigger: {
+                trigger: ".street-cuisine",
+                start: "top 80%",
+            },
+            y: 20,
+            opacity: 0,
+            duration: 1.5,
+            ease: "power1.out"
+        });
 
+        //enjoy-food
+        gsap.from("#enjoy", {
+            scrollTrigger: {
+                trigger: ".enjoy-food-content",
+                start: "top 80%",
+            },
+            y: 20,
+            opacity: 0,
+            duration: 1.5,
+            ease: "power1.out"
+        });
+
+        //order-menu
+        gsap.from("#menu", {
+            scrollTrigger: {
+                trigger: ".order-menu",
+                start: "top 80%",
+            },
+            y: 20,
+            opacity: 0,
+            duration: 1.5,
+            ease: "power1.out"
+        });
+
+        //review-head
+        gsap.from("#ppl-review", {
+            scrollTrigger: {
+                trigger: ".review-header",
+                start: "top 80%",
+            },
+            y: 20,
+            opacity: 0,
+            duration: 1.5,
+            ease: "power1.out"
+        });
+
+        //footer
+        gsap.registerPlugin(SplitText, ScrollTrigger);
         const footerSplit = new SplitText('.footer-bg-text', {
         });
 
