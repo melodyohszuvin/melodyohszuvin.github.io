@@ -1,0 +1,36 @@
+.hero {
+    background-color: var(--bg-promotion);
+
+    padding: 80px 70px;
+    gap: 75px;
+
+    display: flex;
+    align-items: center;
+
+    h1 {
+        text-transform: uppercase;
+        color: var(--readmore-btn);
+    }
+
+    h2 {
+        margin-top: 55px;
+        margin-bottom: 15px;
+    }
+
+    p {
+        color: var(--text-review-button);
+        margin-bottom: 55px;
+    }
+}
+
+.hero-img {
+    flex: 1;
+
+    img {
+        width: 100%;
+    }
+}
+
+.hero-text {
+    flex: 1;
+}
