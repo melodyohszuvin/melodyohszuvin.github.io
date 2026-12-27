@@ -333,8 +333,13 @@ body {
         min-height: 120px;
     }
 
-    .potato-img {
+    /*.potato-img {
         width: 55px;
+    }*/
+
+    .display-title {
+        background-image: url("../images/streetfood-and-eatfast-t.png");
+        background-size: 2099px 120px;
     }
 
     .street-cuisine .section-title {
@@ -394,8 +399,13 @@ body {
 }
 
 @media (max-width: 768px) {
-    .display-potato {
+    /*.display-potato {
         min-height: 120px;
+    }*/
+
+    .display-title {
+        background-image: url("../images/streetfood-and-eatfast-m.png");
+        background-size: 2099px 90px;
     }
 
     .hero-img-left,
