@@ -255,6 +255,8 @@ p {
     font-family: var(--font-body);
     font-size: var(--fs-pharagraph-desktop);
     line-height: var(--lh-pharagraph-desktop);
+
+    color: var(--text-paragraph);
 }
 
 .description {

@@ -1,3 +1,7 @@
+body {
+    background-color: var(--bg-default);
+}
+
 .hero {
     background-color: var(--bg-promotion);
 
@@ -62,4 +66,44 @@
         color: var(--text-review-button);
         width: 40%;
     }
+}
+
+.deals {
+    display: flex;
+    flex-direction: column;
+    gap: 145px;
+    padding: 80px 70px;
+}
+
+.deals-sect {
+    display: flex;
+    align-items: center;
+    gap: 6%;
+
+    h1 {
+        margin-bottom: 15px;
+    }
+}
+
+.deals-text {
+    flex: 1;
+}
+
+.deals-img {
+    flex: 1;
+
+    img {
+        width: 100%;
+
+    }
+}
+
+.left {
+    text-align: left;
+    flex-direction: row;
+}
+
+.right {
+    flex-direction: row-reverse;
+    text-align: right;
 }
