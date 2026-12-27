@@ -121,4 +121,28 @@ body {
     padding: 80px 70px;
 }
 
-.bundles {}
+.bundles {
+    display: flex;
+    gap: 2%;
+
+    margin-top: 50px;
+}
+
+.y-bundle {
+    background-color: var(--bg-promotion);
+}
+
+.w-bundle {
+    background-color: var(--bg-card);
+}
+
+.r-bundle {
+    background-color: var(--bg-banner-primary);
+    color: var(--banner-title);
+}
+
+.bundle {
+    text-align: center;
+    flex: 1;
+    padding: 40px 30px;
+}
