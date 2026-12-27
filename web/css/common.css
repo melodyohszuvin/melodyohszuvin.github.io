@@ -129,6 +129,7 @@ input {
     background: var(--bg-footer);
     padding: 120px 70px 20px;
     font-family: var(--font-body);
+    overflow: hidden;
 }
 
 .footer-link {

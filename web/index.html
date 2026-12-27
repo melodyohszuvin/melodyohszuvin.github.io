@@ -296,6 +296,19 @@
             repeat: -1,
             ease: "none"
         });
+
+        gsap.registerPlugin(SplitText, ScrollTrigger);
+
+        const footerSplit = new SplitText('.footer-bg-text', {
+        });
+
+        gsap.from(footerSplit.chars, {
+            scrollTrigger: ".footer-bg-text",
+            yPercent: 100,
+            opacity: 0,
+            duration: 1.9,
+            stagger: 0.1
+        });
     </script>
 </body>
 
