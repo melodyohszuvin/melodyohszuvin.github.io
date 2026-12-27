@@ -201,3 +201,34 @@ body {
 .bring-btn {
     align-self: flex-end;
 }
+
+@media (max-width: 1280px) {
+
+    .hero {
+        padding: 70px 50px;
+    }
+
+    .deals {
+        padding: 70px 40px;
+    }
+
+    .bundle {
+        padding: 30px 40px;
+    }
+
+    .y-bundle {
+        h1 {
+            width: 90%;
+        }
+    }
+
+    .r-bundle {
+        h1 {
+            width: 80%;
+        }
+    }
+
+    .bring {
+        padding: 50px;
+    }
+}
