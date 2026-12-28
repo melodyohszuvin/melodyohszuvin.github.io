@@ -13,3 +13,16 @@ toggleButton.addEventListener("click", () => {
         toggleButton.style.color = ""
     }
 });
+
+//footer
+gsap.registerPlugin(SplitText, ScrollTrigger);
+const footerSplit = new SplitText('.footer-bg-text', {
+});
+
+gsap.from(footerSplit.chars, {
+    scrollTrigger: ".footer-bg-text",
+    yPercent: 100,
+    opacity: 0,
+    duration: 1.9,
+    stagger: 0.1
+});
