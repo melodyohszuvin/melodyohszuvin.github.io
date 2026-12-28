@@ -305,6 +305,23 @@ input {
         z-index: 1001;
     }
 
+    .has-submenu {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .submenu {
+        position: static;
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    .has-submenu>a::after {
+        content: none;
+    }
+
     /*footer*/
     .footer {
         padding: 80px 30px 20px;

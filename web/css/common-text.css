@@ -71,22 +71,18 @@
 
     --fs-menu-item-title-desktop: 23px;
     --fs-menu-item-title-tablet: 20px;
-    --fs-menu-item-title-mobile: 20px;
+
 
     --fs-pharagraph-desktop: 16px;
-    --fs-pharagraph-tablet: 16px;
     --fs-pharagraph-mobile: 15px;
 
-    --fs-description-desktop: 14px;
-    --fs-description-tablet: 14px;
-    --fs-description-mobile: 14px;
+    --fs-description: 14px;
 
     --fs-footer-bg-text-desktop: 18vw;
     /*--fs-footer-bg-text-tablet: 18vw;
     --fs-footer-bg-text-mobile: 132px;*/
 
     --fs-footer-links-desktop: 16px;
-    --fs-footer-links-tablet: 16px;
     --fs-footer-links-mobile: 15px;
 
     --fs-reviewer-name-desktop: 18px;
@@ -95,6 +91,7 @@
 
     --fs-bundle-title-desktop: 28px;
     --fs-bundle-title-tablet: 22px;
+
 
     /*line-height*/
     --lh-navigation-desktop: 24px;
@@ -144,22 +141,17 @@
 
     --lh-menu-item-title-desktop: 27px;
     --lh-menu-item-title-tablet: 24px;
-    --lh-menu-item-title-mobile: 23px;
 
     --lh-pharagraph-desktop: 26px;
-    --lh-pharagraph-tablet: 26px;
     --lh-pharagraph-mobile: 24px;
 
-    --lh-description-desktop: 17px;
-    --lh-description-tablet: 17px;
-    --lh-description-mobile: 17px;
+    --lh-description: 17px;
 
     /*--lh-footer-bg-text-desktop: 280px;
     --lh-footer-bg-text-tablet: 250px;
     --lh-footer-bg-text-mobile: 150px;*/
 
     --lh-footer-links-desktop: 26px;
-    --lh-footer-links-tablet: 26px;
     --lh-footer-links-mobile: 24px;
 
     --lh-reviewer-name-desktop: 20px;
@@ -267,8 +259,8 @@ p {
 
 .description {
     font-family: var(--font-body);
-    font-size: var(--fs-description-desktop);
-    line-height: var(--lh-description-desktop);
+    font-size: var(--fs-description);
+    line-height: var(--lh-description);
 }
 
 .footer-bg-text {
@@ -361,25 +353,10 @@ p {
         line-height: var(--lh-menu-item-title-tablet);
     }
 
-    p {
-        font-size: var(--fs-pharagraph-tablet);
-        line-height: var(--lh-pharagraph-tablet);
-    }
-
-    .description {
-        font-size: var(--fs-description-tablet);
-        line-height: var(--lh-description-tablet);
-    }
-
     /*.footer-bg-text {
         font-size: var(--fs-footer-bg-text-tablet);
         line-height: var(--lh-footer-bg-text-tablet);
     }*/
-
-    .footer-links {
-        font-size: var(--fs-footer-links-tablet);
-        line-height: var(--lh-footer-links-tablet);
-    }
 
     .review-name {
         font-size: var(--fs-reviewer-name-tablet);
@@ -449,19 +426,9 @@ p {
         line-height: var(--lh-dropdown-title-mobile);
     }
 
-    .menu-item-title {
-        font-size: var(--fs-menu-item-title-mobile);
-        line-height: var(--lh-menu-item-title-mobile);
-    }
-
     p {
         font-size: var(--fs-pharagraph-mobile);
         line-height: var(--lh-pharagraph-mobile);
-    }
-
-    .description {
-        font-size: var(--fs-description-mobile);
-        line-height: var(--lh-description-mobile);
     }
 
     /*.footer-bg-text {
