@@ -104,6 +104,36 @@
     filter: invert(1);
 }
 
+.has-submenu {
+    position: relative;
+}
+
+.submenu {
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s;
+
+    position: absolute;
+
+
+}
+
+.submenu a {
+    display: block;
+    white-space: nowrap;
+}
+
+.has-submenu>a::after {
+    content: "⌄";
+    margin-left: 4px;
+}
+
+.has-submenu:hover>.submenu {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+
 .hamburger-menu {
     display: none;
 }
