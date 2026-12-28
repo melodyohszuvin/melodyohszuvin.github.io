@@ -8,7 +8,7 @@ body {
     padding: 20px 70px;
 }
 
-.news_head,
+.news-head,
 .news-content {
     display: flex;
     border-bottom: 1px solid var(--border-line-break);
@@ -16,9 +16,9 @@ body {
 }
 
 .news-left,
-.news_head .eyebrow,
+.news-head .eyebrow,
 .news-right,
-.news_head .section-title {
+.news-head .section-title {
     width: 50%;
 }
 

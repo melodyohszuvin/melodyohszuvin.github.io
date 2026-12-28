@@ -17,6 +17,7 @@ body {
 
 .hero-banner p {
     max-width: 450px;
+    color: var(--banner-title);
 }
 
 .hours-card {
@@ -56,6 +57,10 @@ body {
 /*contact-section*/
 .star {
     color: var(--star);
+}
+
+.review-name {
+    color: var(--text-main);
 }
 
 .contact-section {

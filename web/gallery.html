@@ -48,7 +48,7 @@
     <div class="news-container">
         <div class="news">
 
-            <div class="news_head">
+            <div class="news-head">
                 <div class="eyebrow">Street Food Stories</div>
                 <div class="section-title">Latest News </div>
             </div>
@@ -78,7 +78,7 @@
         </div>
     </div>
 
-    <div class="feature">
+    <div class="feature" id="feature">
 
         <div class="feature-card">
             <img src="images/redicon-potato.png" alt="fries">
@@ -239,6 +239,46 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/common.js"></script>
+
+    <script>
+        //news
+        gsap.from(".news-head, .news-content", {
+            y: 50,
+            opacity: 0,
+            stagger: 0.4,
+            scrollTrigger: ".news"
+        });
+
+        gsap.from(".feature-card", {
+            scrollTrigger: {
+                trigger: ".feature",
+                start: "top 80%",
+            },
+            y: 20,
+            opacity: 0,
+            duration: 2,
+            ease: "power1.out",
+            stagger: 0.7
+        });
+
+        //by the number
+        gsap.from(".number-intro", {
+            scrollTrigger: { trigger: ".number", start: "top 80%" },
+            y: 30,
+            opacity: 0,
+            duration: 1
+        });
+
+        // number
+        gsap.from(".number .number-item", {
+            scrollTrigger: { trigger: ".number", start: "top 80%" },
+            y: 30,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.2,
+            delay: 1
+        });
+    </script>
 </body>
 
 </html>
