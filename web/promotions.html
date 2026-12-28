@@ -46,7 +46,7 @@
         </div>
     </div>
 
-    <div class="hero">
+    <div class="hero" id="hero">
         <div class="hero-img">
             <img src="images/burgerwithhands.png">
         </div>
@@ -315,8 +315,20 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
-    <script src="js/gallery.js"></script>
     <script src="js/common.js"></script>
+
+    <script>
+        gsap.from("#hero", {
+            scrollTrigger: {
+                trigger: ".hero",
+                start: "top center",
+            },
+            y: 15,
+            opacity: 0,
+            duration: 2.5,
+            ease: "power2.out"
+        });
+    </script>
 </body>
 
 </html>

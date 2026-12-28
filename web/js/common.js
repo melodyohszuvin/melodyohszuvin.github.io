@@ -14,6 +14,23 @@ toggleButton.addEventListener("click", () => {
     }
 });
 
+const questions = document.querySelectorAll(".faq-question");
+
+questions.forEach((question) => {
+    question.addEventListener("click", () => {
+
+        const item = question.parentElement;
+        item.classList.toggle("open");
+
+        const icon = question.querySelector(".faq-icon");
+        if (item.classList.contains("open")) {
+            icon.innerHTML = "&minus;";
+        } else {
+            icon.innerHTML = "+";
+        }
+    });
+});
+
 //footer
 gsap.registerPlugin(SplitText, ScrollTrigger);
 const footerSplit = new SplitText('.footer-bg-text', {

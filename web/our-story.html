@@ -49,7 +49,7 @@
         </div>
     </div>
 
-    <div class="hero">
+    <div class="hero" id="hero">
 
         <div class="hero-img">
             <img src="images/driven-by.png" alt="a picture of a white guy in a chef outfit crossing his arms">
@@ -205,11 +205,50 @@
 
     </div>
 
+    <div class="footer">
+        <div class="footer-info">
+            <div class="footer-left">
+                <div class="footer-link">
+                    <p>1201 Barton Springs Rd,</p>
+                    <p>Austin, TX 78704</p>
+                </div>
+
+                <div class="footer-link">
+                    <p>info@elementra.com</p>
+                    <p><a href="tel:+18408412569">+1 840 841 25 69</a></p>
+                </div>
+
+                <div class="footer-link">
+                    <a href="https://x.com/" target="_blank">Twitter</a>
+                    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+                    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+                    <a href="https://www.youtube.com/" target="_blank">Youtube</a>
+                </div>
+            </div>
+
+            <div class="footer-link">© ThemeRex. 2026. All Rights Reserved.</div>
+        </div>
+
+        <div class="footer-bg-text">ELEMENTRA</div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
-    <script src="js/gallery.js"></script>
     <script src="js/common.js"></script>
+
+    <script>
+        gsap.from("#hero", {
+            scrollTrigger: {
+                trigger: ".hero",
+                start: "top center",
+            },
+            y: 15,
+            opacity: 0,
+            duration: 2.5,
+            ease: "power2.out"
+        });
+    </script>
 </body>
 
 </html>

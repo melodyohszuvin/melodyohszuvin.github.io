@@ -170,9 +170,8 @@ p {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: var(--bg-location-menu);
-    padding: 57px 48px;
     gap: 25px;
+    cursor: pointer;
 }
 
 .faq-icon {
@@ -188,6 +187,20 @@ p {
     font-weight: bolder;
 }
 
+.faq-item {
+    background-color: var(--bg-location-menu);
+    padding: 57px 48px;
+}
+
+.faq-ans {
+    display: none;
+    margin-top: 20px;
+    padding-right: 68px;
+}
+
+.faq-item.open .faq-ans {
+    display: block;
+}
 
 @media (max-width:1280px) {
 

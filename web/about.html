@@ -141,29 +141,60 @@
         <h1 class="section-title">Frequently asked questions about our services</h1>
 
         <div class="faq-list">
-            <div class="faq-question">
-                <h3 class="dropdown-title">
-                    What type of food service are available?
-                </h3><span class="faq-icon">+</span>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3 class="dropdown-title">
+                        What type of food service are available?
+                    </h3><span class="faq-icon">+</span>
+                </div>
+                <p class="faq-ans">
+                    We offer walk-up service at our truck, catering for private and corporate events, and pre-ordered
+                    group bundles for pickup or local drop-off.
+                </p>
             </div>
 
-            <div class="faq-question">
-                <h3 class="dropdown-title">
-                    How quickly can Elementra serve at my event?
-                </h3><span class="faq-icon">+</span>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3 class="dropdown-title">
+                        How quickly can Elementra serve at my event?
+                    </h3><span class="faq-icon">+</span>
+                </div>
+                <p class="faq-ans">
+                    Our crew can serve up to 100 guests an hour. We arrive about an hour early to set up, so the grill
+                    is hot when your guests are hungry.
+                </p>
             </div>
 
-            <div class="faq-question">
-                <h3 class="dropdown-title">
-                    Can I customize the menu for my event?
-                </h3><span class="faq-icon">+</span>
+
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3 class="dropdown-title">
+                        Can I customize the menu for my event?
+                    </h3><span class="faq-icon">+</span>
+                </div>
+                <p class="faq-ans">
+                    Yes! Pick from our signature burgers, sides and sauces, or ask about vegetarian options and custom
+                    specials for your event.
+                </p>
             </div>
 
-            <div class="faq-question">
-                <h3 class="dropdown-title">
-                    Which events or groups does Elementra serve?
-                </h3><span class="faq-icon">+</span>
+
+
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3 class="dropdown-title">
+                        Which events or groups does Elementra serve?
+                    </h3><span class="faq-icon">+</span>
+                </div>
+                <p class="faq-ans">
+                    Weddings, birthdays, office lunches, school events, festivals and night markets. If there's a crowd
+                    to feed, we'll roll up.
+                </p>
             </div>
+
 
         </div>
     </div>
@@ -198,10 +229,20 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
-    <script src="js/gallery.js"></script>
     <script src="js/common.js"></script>
 
-
+    <script>
+        gsap.from("#hero", {
+            scrollTrigger: {
+                trigger: ".hero",
+                start: "top center",
+            },
+            y: 15,
+            opacity: 0,
+            duration: 2.5,
+            ease: "power2.out"
+        });
+    </script>
 </body>
 
 </html>
