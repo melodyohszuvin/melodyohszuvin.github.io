@@ -163,6 +163,16 @@
 @media (max-width: 1280px) {
     .hero {
         padding: 0px 30px;
+
+        gap: 4%;
+    }
+
+    .hero-text {
+        gap: 6%;
+    }
+
+    .hero-img {
+        align-self: center;
     }
 
     .banner {
