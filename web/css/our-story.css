@@ -80,3 +80,51 @@
         width: 100%;
     }
 }
+
+.banner {
+    margin: 15% 0 8%;
+
+    img {
+        width: 100%;
+    }
+}
+
+.our-story {
+    display: flex;
+    padding: 0 70px;
+
+    gap: 12%;
+
+    margin-bottom: 100px;
+}
+
+.story-text {
+    flex: 1;
+
+    h1,
+    p {
+        margin: 30px 0;
+    }
+
+    h1 {
+        margin-top: 20px;
+    }
+}
+
+.story-img {
+    flex: 1.2;
+
+    img {
+        width: 100%;
+    }
+}
+
+.team {
+    padding: 80px 70px;
+}
+
+.team-text {
+    h2 {
+        text-transform: uppercase;
+    }
+}
