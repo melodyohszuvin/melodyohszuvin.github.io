@@ -121,10 +121,37 @@
 
 .team {
     padding: 80px 70px;
+    display: flex;
+
+    gap: 80px;
+
+    justify-content: center;
 }
 
 .team-text {
+    flex: 1;
+
+    h1 {
+        margin: 20px 0;
+    }
+
     h2 {
         text-transform: uppercase;
+    }
+}
+
+.samantah {
+    flex: 1;
+
+    h3 {
+        margin-top: 20px;
+    }
+}
+
+.marcus {
+    flex: 1;
+
+    h3 {
+        margin-top: 20px;
     }
 }
