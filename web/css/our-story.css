@@ -82,7 +82,7 @@
 }
 
 .banner {
-    margin: 15% 0 8%;
+    margin: 180px 0 100px;
 
     img {
         width: 100%;
@@ -96,6 +96,8 @@
     gap: 12%;
 
     margin-bottom: 100px;
+    align-items: center;
+
 }
 
 .story-text {
@@ -112,7 +114,7 @@
 }
 
 .story-img {
-    flex: 1.2;
+    flex: 1.5;
 
     img {
         width: 100%;
@@ -140,18 +142,37 @@
     }
 }
 
-.samantah {
+.leader-info {
     flex: 1;
 
     h3 {
         margin-top: 20px;
     }
+
+    img {
+        width: 100%;
+    }
 }
 
-.marcus {
-    flex: 1;
+@media (max-width: 1280px) {
+    .hero {
+        padding: 0px 30px;
+    }
 
-    h3 {
-        margin-top: 20px;
+    .banner {
+        margin: 120px 0;
+    }
+
+    .elevating {
+        padding: 0 30px;
+    }
+
+    .our-story {
+        padding: 0 30px;
+        gap: 70px;
+    }
+
+    .team {
+        padding: 60px 30px;
     }
 }
