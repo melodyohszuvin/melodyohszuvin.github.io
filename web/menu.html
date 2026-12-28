@@ -41,7 +41,7 @@
     </div>
 
     <div class="hero-banner">
-        <div class="menu-hero-content">
+        <div class="menu-hero-content" id="hero">
             <div class="eyebrow">YOUR NEXT FAVOURITE BITE</div>
             <div class="starts">DISCOVER<br>OUR MENU</div>
             <p>From juicy burgers and loaded hot dogs to delicious tacos, crispy sides and refreshing drinks,discover
@@ -255,7 +255,8 @@
         <div class="order-img-m">
             <img src="images/ffstreet-bg-m.png" alt="Order Now Background Image">
         </div>
-        <div class="section-title">SAVOR FRESH FAST FOOD RIGHT ON YOUR STREET</div>
+        <div class="section-title">
+            SAVOR FRESH FAST FOOD RIGHT ON YOUR STREET</div>
     </div>
 
     <div class="footer">
@@ -289,6 +290,19 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/common.js"></script>
+
+    <script>
+        gsap.from("#hero", {
+            scrollTrigger: {
+                trigger: ".menu-hero-content",
+                start: "top center",
+            },
+            y: 15,
+            opacity: 0,
+            duration: 2.5,
+            ease: "power2.out"
+        });
+    </script>
 </body>
 
 </html>
