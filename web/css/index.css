@@ -266,6 +266,10 @@ body {
     .section-title {
         max-width: 900px;
     }
+
+    p {
+        color: var(--text-review-button);
+    }
 }
 
 .review-header {

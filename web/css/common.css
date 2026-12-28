@@ -150,7 +150,7 @@ input {
 .submit {
     background-color: var(--defalt-btn);
     padding: 10px 35px;
-    color: white;
+    color: var(--text-review-button);
     font-family: var(--font-heading);
     font-size: 20px;
 }
@@ -183,6 +183,7 @@ input {
 
 .footer-link p {
     margin: 0;
+    color: var(--text-footer);
 }
 
 .footer-link a {
