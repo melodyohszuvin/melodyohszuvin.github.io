@@ -14,7 +14,7 @@ toggleButton.addEventListener("click", () => {
     }
 });
 
-const questions = document.querySelectorAll(".faq-question");
+const questions = document.querySelectorAll(".faq-question, .before-question");
 
 questions.forEach((question) => {
     question.addEventListener("click", () => {
@@ -22,7 +22,7 @@ questions.forEach((question) => {
         const item = question.parentElement;
         item.classList.toggle("open");
 
-        const icon = question.querySelector(".faq-icon");
+        const icon = question.querySelector(".faq-icon, .before-icon");
         if (item.classList.contains("open")) {
             icon.innerHTML = "&minus;";
         } else {

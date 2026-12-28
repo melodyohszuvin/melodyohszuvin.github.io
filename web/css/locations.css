@@ -117,8 +117,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: var(--bg-default);
-    padding: 57px 48px;
+    gap: 25px;
+    cursor: pointer;
 }
 
 .before-icon {
@@ -132,6 +132,22 @@ body {
     background-color: var(--bg-location-menu);
     font-size: 24px;
     font-weight: bolder;
+}
+
+.before-item {
+    background-color: var(--bg-default);
+    padding: 57px 48px;
+}
+
+.before-ans {
+    display: none;
+    margin-top: 20px;
+    padding-right: 68px;
+    color: var(--text-paragraph);
+}
+
+.before-item.open .before-ans {
+    display: block;
 }
 
 .pop-up {
@@ -249,10 +265,6 @@ body {
         margin-top: 45px;
     }
 
-    .before-question {
-        padding: 45px 20px;
-    }
-
     .pop-up {
         padding: 10px 50px 90px;
 
@@ -311,7 +323,7 @@ body {
         padding: 10px 20px;
     }
 
-    .before-question {
+    .before-item {
         padding: 20px 30px;
     }
 
