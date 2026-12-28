@@ -7,13 +7,15 @@
 
     gap: 8%;
 
-    img {
-        width: 100%;
-    }
 }
 
 .hero-img {
     flex: 1.2;
+
+    img {
+        object-fit: cover;
+        width: 100%;
+    }
 }
 
 .hero-text {
@@ -156,6 +158,7 @@
 
 .pics {
     display: flex;
+    flex: 2;
 
     gap: 80px;
 }
@@ -165,6 +168,8 @@
         padding: 0px 30px;
 
         gap: 4%;
+
+        align-items: stretch;
     }
 
     .hero-text {
@@ -172,7 +177,10 @@
     }
 
     .hero-img {
-        align-self: center;
+        img {
+            height: 100%;
+            object-fit: cover;
+        }
     }
 
     .banner {
@@ -181,11 +189,22 @@
 
     .elevating {
         padding: 0 30px;
+
+        gap: 8%;
     }
 
     .our-story {
         padding: 0 30px;
         gap: 70px;
+        align-items: stretch;
+    }
+
+    .story-img {
+
+        img {
+            height: 100%;
+            object-fit: cover;
+        }
     }
 
     .team {
@@ -196,6 +215,12 @@
 
     .pics {
         gap: 50px;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-text {
+        flex: 1.3;
     }
 }
 
