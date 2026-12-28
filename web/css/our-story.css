@@ -154,13 +154,19 @@
     }
 }
 
+.pics {
+    display: flex;
+
+    gap: 80px;
+}
+
 @media (max-width: 1280px) {
     .hero {
         padding: 0px 30px;
     }
 
     .banner {
-        margin: 120px 0;
+        margin: 8% 0;
     }
 
     .elevating {
@@ -174,5 +180,72 @@
 
     .team {
         padding: 60px 30px;
+
+        gap: 50px;
     }
+
+    .pics {
+        gap: 50px;
+    }
+}
+
+@media (max-width: 765px) {
+
+    .hero {
+        flex-direction: column;
+
+        margin-top: 60px;
+        gap: 45px;
+
+        padding: 0 20px;
+    }
+
+    .hero-text {
+        gap: 40px;
+    }
+
+    .elevating {
+        flex-direction: column-reverse;
+        align-items: stretch;
+
+        gap: 20px;
+
+    }
+
+    .elevating-img {
+        img {
+            object-fit: cover;
+            aspect-ratio: 1/1;
+        }
+    }
+
+    .elevating-text {
+        h3 {
+            margin-top: 30px;
+        }
+    }
+
+    .banner {
+        margin: 50px 0;
+    }
+
+    .our-story {
+        padding: 0 20px;
+        flex-direction: column-reverse;
+
+        gap: 20px;
+
+        margin-bottom: 60px;
+    }
+
+    .team {
+        flex-direction: column;
+
+        padding: 60px 20px;
+    }
+
+    .pics {
+        gap: 25px;
+    }
+
 }
