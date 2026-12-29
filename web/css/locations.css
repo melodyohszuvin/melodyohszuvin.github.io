@@ -191,11 +191,6 @@ body {
     }
 }
 
-.line-break {
-    border-bottom: 2px solid var(--border-line-break);
-    margin: 0px 110px;
-}
-
 .book-event {
     padding: 75px 70px;
 

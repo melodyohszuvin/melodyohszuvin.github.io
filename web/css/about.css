@@ -101,11 +101,6 @@ p {
     }
 }
 
-.line-break {
-    border-bottom: 2px solid var(--border-line-break);
-    margin: 0px 110px;
-}
-
 .journey {
     padding: 50px 70px;
 

@@ -45,11 +45,6 @@
     }
 }
 
-.line-break {
-    border-bottom: 2px solid var(--border-line-break);
-    margin: 0px 110px;
-}
-
 .elevating {
     padding: 0 70px;
     margin-top: 80px;
@@ -168,8 +163,6 @@
         padding: 0px 30px;
 
         gap: 4%;
-
-        align-items: stretch;
     }
 
     .hero-text {
@@ -177,6 +170,8 @@
     }
 
     .hero-img {
+        align-self: stretch;
+
         img {
             height: 100%;
             object-fit: cover;
