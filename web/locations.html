@@ -409,7 +409,6 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/common.js"></script>
-    <script src="js/location.js"></script>
 
     <script>
         gsap.from("#hero", {
@@ -422,6 +421,27 @@
             duration: 2.5,
             ease: "power2.out"
         });
+    </script>
+
+    <script>
+        function setupTabs(area) {
+            const tabs = document.querySelectorAll(area + " .tabs");
+            const panels = document.querySelectorAll(area + " .location-info");
+
+            tabs.forEach((tab, index) => {
+                tab.addEventListener("click", () => {
+
+                    tabs.forEach((t) => t.classList.remove("tabs-active"));
+                    panels.forEach((p) => p.classList.remove("panel-active"));
+
+                    tab.classList.add("tabs-active");
+                    panels[index].classList.add("panel-active");
+                });
+            });
+        }
+
+        setupTabs(".locations-desktop");
+        setupTabs(".location-mobile");
     </script>
 
 </body>

@@ -230,18 +230,24 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
     <script src="js/common.js"></script>
-
     <script>
-        gsap.from("#hero", {
-            scrollTrigger: {
-                trigger: ".hero",
-                start: "top center",
-            },
-            y: 15,
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.from(".brands img", {
+            y: 50,
             opacity: 0,
-            duration: 2.5,
-            ease: "power2.out"
+            ease: "power4.out",
+            delay: 0.2,
+            stagger: 0.6,
+
+            scrollTrigger: {
+                trigger: container,
+                start: "top 60%",
+                markers: true,
+                scrub: 1
+            }
         });
+
     </script>
 </body>
 
