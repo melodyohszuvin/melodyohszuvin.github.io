@@ -14,6 +14,8 @@ toggleButton.addEventListener("click", () => {
     }
 });
 
+//for dropdown questions
+
 const questions = document.querySelectorAll(".faq-question, .before-question");
 
 questions.forEach((question) => {

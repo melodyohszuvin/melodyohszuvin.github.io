@@ -112,11 +112,6 @@ body {
     }
 }
 
-.line-break {
-    border-bottom: 2px solid var(--border-line-break);
-    margin: 0px 110px;
-}
-
 .group {
     padding: 80px 70px;
 }
@@ -209,7 +204,7 @@ body {
     }
 
     .deals {
-        padding: 70px 40px;
+        padding: 70px 30px;
     }
 
     .bundle {
@@ -261,7 +256,7 @@ body {
     .deals {
         padding: 50px 20px;
 
-        gap: 100px;
+        gap: 80px;
 
     }
 
