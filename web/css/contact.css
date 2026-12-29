@@ -134,31 +134,8 @@ body {
     color: var(--border-color);
 }
 
-.contact-section label[for="name"] {
-    order: -4;
-}
-
-.contact-section label[for="email"] {
-    order: -3;
-}
-
-.contact-section #name {
-    order: -2;
-}
-
-.contact-section #email {
-    order: -1;
-}
-
 .contact-section form>* {
     flex: 0 0 100%;
-}
-
-.contact-section label[for="name"],
-.contact-section label[for="email"],
-.contact-section #name,
-.contact-section #email {
-    flex-basis: calc(50% - 5px);
 }
 
 .contact-section #agree,
@@ -168,6 +145,7 @@ body {
 }
 
 .contact-section label[for="phone"],
+.contact-section label[for="email"],
 .contact-section form p {
     margin-top: 20px;
 }
@@ -241,7 +219,7 @@ body {
     padding: 70px;
 }
 
-/* 还没填时的提示字 */
+/* 还没填时的label */
 .collab-form input::placeholder,
 .collab-form textarea::placeholder {
     color: var(--border-color);
@@ -269,7 +247,8 @@ body {
 }
 
 .collab-form .collab-form-right {
-    flex: 1;
+    min-width: 0;
+    flex: 0 0 100%;
     min-width: 0;
 }
 
