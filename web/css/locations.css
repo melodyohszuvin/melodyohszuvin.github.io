@@ -29,6 +29,7 @@ body {
     width: 300px;
     background-color: var(--bg-default);
     padding: 20px 25px;
+    cursor: pointer;
 
     h2 {
         text-transform: uppercase;
@@ -96,6 +97,20 @@ body {
         width: 100%;
         margin-top: 25px;
     }
+}
+
+.locations-desktop .location-info,
+.location-mobile .location-info {
+    display: none;
+}
+
+.locations-desktop .location-info.panel-active,
+.location-mobile .location-info.panel-active {
+    display: flex;
+}
+
+.location-info .info-text p {
+    color: var(--text-base);
 }
 
 .before {
