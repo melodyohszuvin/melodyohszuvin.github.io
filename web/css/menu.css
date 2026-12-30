@@ -305,7 +305,27 @@ p {
 
 @media (max-width: 768px) {
     .hero-banner {
-        flex-direction: column-reverse;
+        min-height: 0;
+    }
+
+    .hero-banner .menu-hero-img {
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .hero-banner .menu-hero-content {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .hero-banner .menu-hero-content p {
+        width: 100%;
+        max-width: 450px;
+        margin-top: 16px;
+    }
+
+    .hero-banner .menu-hero-content .banner-title {
+        line-height: 1.1;
     }
 
     .hero-banner .menu-hero-content p {
