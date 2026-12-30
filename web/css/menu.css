@@ -439,4 +439,30 @@ p {
         object-fit: cover;
         display: block;
     }
+
+    .category-food .category-img {
+        display: none;
+    }
+
+    .category-food .category-img-mobile {
+        display: block;
+    }
+
+    .category-food .category-img-mobile img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .ff-street {
+        height: 400px;
+        min-height: 0;
+        padding: 30px
+    }
+
+    .ff-street .order-img img,
+    .ff-street .order-img-m img {
+        object-fit: cover;
+        object-position: 30% center;
+    }
 }
