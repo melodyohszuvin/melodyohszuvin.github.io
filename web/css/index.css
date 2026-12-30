@@ -12,7 +12,7 @@ body {
     background-image: url("../images/background.jpg");
     color: var(--bg-default);
     text-align: center;
-    min-height: 930px;
+    min-height: 140vh;
     padding: 103px 70px 20px;
 }
 
@@ -310,10 +310,6 @@ body {
 }
 
 @media (max-width: 1280px) {
-    .display-potato {
-        min-height: 120px;
-    }
-
     .display-title {
         background-image: url("../images/streetfood-and-eatfast-t.png");
         background-size: 2099px 120px;
@@ -370,6 +366,17 @@ body {
 }
 
 @media (max-width: 768px) {
+    .hero-banner {
+        min-height: 10vh;
+    }
+
+    .hero-banner .banner-title {
+        line-height: 1.1;
+    }
+
+    .hero-banner .hero-content {
+        top: -120px;
+    }
 
     .display-title {
         background-image: url("../images/streetfood-and-eatfast-m.png");
@@ -379,6 +386,20 @@ body {
     .hero-img-left,
     .hero-img-right {
         width: 30%;
+    }
+
+    .hero-banner .hero-img-right {
+        top: auto;
+        bottom: 58%;
+        left: auto;
+        right: -2%;
+    }
+
+    .hero-banner .hero-img-left {
+        top: 50%;
+        bottom: auto;
+        left: -3%;
+        right: auto;
     }
 
     .street-cuisine {
