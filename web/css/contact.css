@@ -169,7 +169,13 @@ body {
     cursor: pointer;
 }
 
+.contact-section form label[for="agree"] {
+    flex: 1 1 0;
+    text-align: left;
+}
+
 .contact-section label[for="agree"] {
+    font-size: 11px;
     font-family: var(--font-body);
     color: var(--text-paragraph);
 }
@@ -350,6 +356,22 @@ body {
         max-width: 450px;
     }
 
+    .contact-section {
+        flex-direction: column;
+        gap: 40px;
+        padding: 50px 60px 60px;
+    }
+
+    .contact-section>.contact-info,
+    .contact-section>form {
+        flex: none;
+    }
+
+    .contact-section form label[for="agree"] {
+        flex: 0 1 auto;
+        max-width: calc(100% - 40px);
+    }
+
     /*collab*/
     .truck-info,
     .collab-form {
@@ -363,6 +385,11 @@ body {
 
     .collab-form .agree label {
         font-size: 13px;
+    }
+
+    .collab>.contact-info {
+        flex-direction: column;
+        gap: 40px;
     }
 }
 
